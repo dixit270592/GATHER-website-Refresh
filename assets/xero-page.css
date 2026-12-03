@@ -1,0 +1,546 @@
+/* Xero integration page only (body.postid-647).
+   Visual language measured on the locked reference pages:
+   Instrument Sans, ink #0a1b30, body #4a5b70, teal #2d7261,
+   16px cards, pill buttons, #f6f8fb bands, media shadow.
+   Loaded only from integrations/xero/index.html.
+   Copy, images, links, and forms are unchanged. */
+
+body.gn-aligned.postid-647 main {
+  color: #0a1b30;
+  font-family: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+body.gn-aligned.postid-647 main :is(h1, h2, h3, h4, p, li, a, button, input, label, span) {
+  font-family: inherit;
+}
+
+/* ---------- Hero ---------- */
+body.gn-aligned.postid-647 main .hero-content {
+  padding-top: clamp(36px, 5vw, 56px);
+  padding-bottom: clamp(36px, 5vw, 64px);
+}
+
+body.gn-aligned.postid-647 main .hero-content > .wp-block-columns {
+  align-items: center !important;
+  gap: 32px 56px;
+}
+
+body.gn-aligned.postid-647 main .xero-logo-row {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin: 0 0 22px;
+}
+
+body.gn-aligned.postid-647 main .xero-logo-row figure {
+  margin: 0;
+}
+
+body.gn-aligned.postid-647 main .xero-logo-row img {
+  display: block;
+  width: auto;
+  max-width: 148px;
+  height: 36px;
+  object-fit: contain;
+}
+
+body.gn-aligned.postid-647 main h1.hero-title {
+  display: block;
+  margin: 0 0 12px;
+  padding: 0;
+  color: #0a1b30;
+  font-size: clamp(2rem, 1.15rem + 2.4vw, 2.8125rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+body.gn-aligned.postid-647 main h2.hero-description {
+  margin: 0 0 14px;
+  padding: 0;
+  max-width: 38rem;
+  color: #4a5b70;
+  font-size: clamp(1.125rem, 1rem + 0.4vw, 1.35rem);
+  font-weight: 500;
+  line-height: 1.45;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+body.gn-aligned.postid-647 main .hero-lead {
+  max-width: 38rem;
+  margin: 0 0 28px;
+  color: #4a5b70;
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+
+body.gn-aligned.postid-647 main .hero-lead strong {
+  color: #0a1b30;
+  font-weight: 600;
+}
+
+body.gn-aligned.postid-647 main .hero-content .wp-block-buttons,
+body.gn-aligned.postid-647 main .xero-section-cta .wp-block-buttons {
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+body.gn-aligned.postid-647 main .hero-content .wp-block-buttons {
+  margin: 0;
+}
+
+body.gn-aligned.postid-647 main .hero-content .small-no-credit-card-text,
+body.gn-aligned.postid-647 main .xero-platform .small-no-credit-card-text {
+  width: auto;
+  margin: 12px 0 0;
+  color: #6d7b8c;
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.4;
+  text-align: left;
+}
+
+body.gn-aligned.postid-647 main .hero-content .border-box img,
+body.gn-aligned.postid-647 main .xero-platform .border-box img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 12px 28px rgba(10, 27, 48, 0.08);
+}
+
+/* ---------- Section headings ---------- */
+body.gn-aligned.postid-647 main .h2-title {
+  color: #0a1b30;
+  font-weight: 600;
+  letter-spacing: -0.022em;
+}
+
+body.gn-aligned.postid-647 main .xero-benefits .h2-title,
+body.gn-aligned.postid-647 main .xero-xero .h2-title,
+body.gn-aligned.postid-647 main .xero-cards--three ~ .h2-title,
+body.gn-aligned.postid-647 main .container > .h2-title {
+  padding-bottom: 12px;
+}
+
+body.gn-aligned.postid-647 main .p-tag {
+  max-width: 40rem;
+  margin: 0 auto 32px;
+  color: #4a5b70;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+/* ---------- Cards ---------- */
+body.gn-aligned.postid-647 main .xero-cards {
+  align-items: stretch !important;
+  gap: 20px;
+}
+
+body.gn-aligned.postid-647 main .xero-card-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+body.gn-aligned.postid-647 main .feature-card {
+  padding: 24px 22px;
+}
+
+body.gn-aligned.postid-647 main .feature-card .feature-card-title {
+  margin: 0 0 8px;
+  color: #0a1b30;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: -0.015em;
+}
+
+body.gn-aligned.postid-647 main .xero-cards--three .feature-card-title {
+  font-size: clamp(1.125rem, 1rem + 0.4vw, 1.375rem);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+body.gn-aligned.postid-647 main .feature-card .feature-card-text {
+  margin: 0;
+  color: #4a5b70;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+
+body.gn-aligned.postid-647 main .feature-card .feature-card-text strong {
+  color: #0a1b30;
+  font-weight: 600;
+}
+
+body.gn-aligned.postid-647 main .feature-card .feature-card-text + .feature-card-text {
+  margin-top: 12px;
+}
+
+body.gn-aligned.postid-647 main .feature-card .wp-block-paragraph:empty {
+  display: none;
+}
+
+body.gn-aligned.postid-647 main .xero-benefits .small-no-credit-card-text,
+body.gn-aligned.postid-647 main .xero-xero .xero-section-cta {
+  text-align: center;
+}
+
+body.gn-aligned.postid-647 main .xero-benefits .small-no-credit-card-text {
+  width: auto;
+  margin: 12px auto 0;
+  color: #6d7b8c;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+body.gn-aligned.postid-647 main .xero-section-cta {
+  margin-top: 36px;
+}
+
+/* ---------- Platform band ---------- */
+body.gn-aligned.postid-647 main .xero-platform {
+  background: #f6f8fb;
+}
+
+body.gn-aligned.postid-647 main .xero-platform .container > .wp-block-columns {
+  align-items: center !important;
+  gap: 28px 56px;
+}
+
+body.gn-aligned.postid-647 main .xero-platform .h2-title {
+  padding-bottom: 12px;
+  font-size: clamp(1.75rem, 1.2rem + 1.6vw, 2.5rem);
+  line-height: 1.12;
+}
+
+body.gn-aligned.postid-647 main .xero-platform .section-text {
+  max-width: 36rem;
+  margin: 0 0 22px;
+  padding-bottom: 0;
+  color: #4a5b70;
+  font-size: 1.0625rem;
+  line-height: 1.55;
+}
+
+body.gn-aligned.postid-647 main .xero-xero {
+  background: #f6f8fb;
+}
+
+/* ---------- Buttons ---------- */
+body.gn-aligned.postid-647 main a {
+  color: #2d7261;
+}
+
+body.gn-aligned.postid-647 main a:hover {
+  color: #1d5449;
+}
+
+body.gn-aligned.postid-647 main .wp-block-button__link {
+  border: 1px solid #2d7261;
+  border-radius: 100px;
+  background: #2d7261;
+  color: #fff;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0;
+  transition: background-color 160ms cubic-bezier(0.2, 0, 0, 1),
+    border-color 160ms cubic-bezier(0.2, 0, 0, 1),
+    color 160ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+body.gn-aligned.postid-647 main .wp-block-button__link:hover {
+  border-color: #1d5449;
+  background: #1d5449;
+  color: #fff;
+}
+
+body.gn-aligned.postid-647 main .border-btn .wp-block-button__link {
+  border: 1px solid #2d7261;
+  background: #fff;
+  color: #1d5449;
+}
+
+body.gn-aligned.postid-647 main .border-btn .wp-block-button__link:hover {
+  border-color: #1d5449;
+  background: #f3f8f6;
+  color: #1d5449;
+}
+
+/* ---------- Connect-in-3-steps accordion ---------- */
+body.gn-aligned.postid-647 main .betterdocs-faq-wrapper {
+  max-width: 860px;
+  margin: 0 auto !important;
+}
+
+body.gn-aligned.postid-647 main .betterdocs-faq-section-title {
+  margin: 0;
+  padding: 0;
+  font-size: 0;
+  line-height: 0;
+}
+
+body.gn-aligned.postid-647 main .betterdocs-faq-title {
+  display: block !important;
+  margin: 0 0 16px;
+  text-align: center;
+}
+
+body.gn-aligned.postid-647 main .betterdocs-faq-title-tag {
+  margin: 0;
+  color: #6d7b8c !important;
+  font-family: "Instrument Sans", ui-sans-serif, system-ui, sans-serif !important;
+  font-size: 0.8125rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.02em !important;
+  line-height: 1.4 !important;
+  text-transform: none !important;
+}
+
+body.gn-aligned.postid-647 main .betterdocs-faq-list {
+  margin: 0;
+  padding: 0;
+}
+
+body.gn-aligned.postid-647 main .betterdocs-faq-list > li {
+  list-style: none;
+  margin: 0 0 12px;
+  padding: 0;
+}
+
+body.gn-aligned.postid-647 main .betterdocs-faq-group {
+  margin: 0 !important;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 16px !important;
+  background: #fff !important;
+  box-shadow: 0 4px 16px rgba(10, 27, 48, 0.04);
+  overflow: hidden;
+}
+
+body.gn-aligned.postid-647 main .betterdocs-faq-1re5c8b.betterdocs-faq-wrapper.betterdocs-shortcode .betterdocs-faq-inner-wrapper .betterdocs-faq-list > li .betterdocs-faq-group {
+  background: #fff !important;
+}
+
+body.gn-aligned.postid-647 main .betterdocs-faq-group.active {
+  border-color: #c5ddd6 !important;
+}
+
+body.gn-aligned.postid-647 main .betterdocs-faq-post {
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 20px !important;
+  background: #fff !important;
+  cursor: pointer;
+}
+
+body.gn-aligned.postid-647 main .betterdocs-faq-post-name {
+  flex: 1;
+  margin: 0;
+  color: #0a1b30 !important;
+  font-family: "Instrument Sans", ui-sans-serif, system-ui, sans-serif !important;
+  font-size: 1rem !important;
+  font-weight: 600 !important;
+  line-height: 1.4 !important;
+  letter-spacing: -0.01em;
+}
+
+body.gn-aligned.postid-647 main .betterdocs-faq-iconplus,
+body.gn-aligned.postid-647 main .betterdocs-faq-iconminus {
+  position: static;
+  width: 22px;
+  height: 22px;
+  flex: none;
+}
+
+body.gn-aligned.postid-647 main .betterdocs-faq-post svg g,
+body.gn-aligned.postid-647 main .betterdocs-faq-post svg path,
+body.gn-aligned.postid-647 main .betterdocs-faq-post svg circle {
+  stroke: #2d7261;
+}
+
+body.gn-aligned.postid-647 main .betterdocs-faq-main-content {
+  padding: 0 20px 18px !important;
+}
+
+body.gn-aligned.postid-647 main .betterdocs-faq-main-content :is(p, li, span, a) {
+  font-family: "Instrument Sans", ui-sans-serif, system-ui, sans-serif !important;
+  font-size: 0.96875rem !important;
+  line-height: 1.65 !important;
+}
+
+body.gn-aligned.postid-647 main .betterdocs-faq-main-content :is(p, li, span) {
+  color: #4a5b70 !important;
+  background: transparent !important;
+}
+
+body.gn-aligned.postid-647 main .betterdocs-faq-main-content a {
+  color: #2d7261 !important;
+  font-weight: 600;
+  text-underline-offset: 2px;
+}
+
+body.gn-aligned.postid-647 main .betterdocs-faq-main-content ol {
+  margin: 8px 0 16px;
+  padding-left: 1.25rem;
+}
+
+body.gn-aligned.postid-647 main .betterdocs-faq-main-content ol > li {
+  margin: 0 0 8px !important;
+  padding-left: 0.35rem;
+  list-style: decimal;
+}
+
+/* ---------- Newsletter ---------- */
+body.gn-aligned.postid-647 main .newsletter-box {
+  padding-top: 40px;
+  padding-bottom: 48px;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(10, 27, 48, 0.04);
+}
+
+body.gn-aligned.postid-647 main .newsletter-title {
+  color: #0a1b30;
+  font-weight: 600;
+  letter-spacing: -0.022em;
+}
+
+body.gn-aligned.postid-647 main .newsletter-text {
+  color: #4a5b70;
+}
+
+body.gn-aligned.postid-647 main .newsletter-box input[type="email"] {
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+}
+
+body.gn-aligned.postid-647 main .newsletter-box input[type="submit"] {
+  border-radius: 100px;
+  background: #2d7261;
+  border: 1px solid #2d7261;
+  color: #fff;
+  font-weight: 600;
+}
+
+body.gn-aligned.postid-647 main .newsletter-box input[type="submit"]:hover {
+  background: #1d5449;
+  border-color: #1d5449;
+}
+
+@media (min-width: 782px) and (max-width: 980px) {
+  body.gn-aligned.postid-647 main .xero-cards--three {
+    flex-wrap: wrap !important;
+  }
+
+  body.gn-aligned.postid-647 main .xero-cards--three > .feature-card {
+    flex-basis: calc(50% - 10px) !important;
+  }
+
+  body.gn-aligned.postid-647 main .xero-cards--three > .feature-card:last-child {
+    flex-basis: 100% !important;
+  }
+}
+
+/* Theme stacks the split hero below 992px. Centre copy with the buttons. */
+@media (max-width: 991px) {
+  body.gn-aligned.postid-647 main .hero-content {
+    padding-top: 28px;
+    padding-bottom: 36px;
+  }
+
+  body.gn-aligned.postid-647 main .hero-content .wp-block-buttons,
+  body.gn-aligned.postid-647 main .xero-platform .wp-block-buttons,
+  body.gn-aligned.postid-647 main .xero-section-cta .wp-block-buttons {
+    justify-content: center;
+  }
+
+  body.gn-aligned.postid-647 main h1.hero-title,
+  body.gn-aligned.postid-647 main h2.hero-description,
+  body.gn-aligned.postid-647 main .hero-lead {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  body.gn-aligned.postid-647 main .xero-logo-row {
+    justify-content: center;
+  }
+
+  body.gn-aligned.postid-647 main .hero-content .small-no-credit-card-text,
+  body.gn-aligned.postid-647 main .xero-platform .small-no-credit-card-text,
+  body.gn-aligned.postid-647 main .xero-benefits .small-no-credit-card-text,
+  body.gn-aligned.postid-647 main .xero-xero .small-no-credit-card-text {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+  }
+
+  body.gn-aligned.postid-647 main .xero-platform .h2-title,
+  body.gn-aligned.postid-647 main .xero-platform .section-text {
+    text-align: center;
+  }
+}
+
+@media (min-width: 600px) {
+  body.gn-aligned.postid-647 main .hero-content .wp-block-buttons {
+    flex-direction: row !important;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 781px) {
+
+  body.gn-aligned.postid-647 main .hero-content .border-box,
+  body.gn-aligned.postid-647 main .xero-platform .border-box {
+    margin-top: 8px;
+  }
+
+  body.gn-aligned.postid-647 main .hero-content .border-box img,
+  body.gn-aligned.postid-647 main .xero-platform .border-box img {
+    box-shadow: 0 8px 20px rgba(10, 27, 48, 0.06);
+  }
+
+  body.gn-aligned.postid-647 main .newsletter-box {
+    padding: 28px 20px 36px;
+  }
+}
+
+@media (max-width: 480px) {
+  body.gn-aligned.postid-647 main .xero-logo-row {
+    gap: 16px;
+  }
+
+  body.gn-aligned.postid-647 main .xero-logo-row img {
+    max-width: 120px;
+    height: 30px;
+  }
+
+  body.gn-aligned.postid-647 main .hero-content .wp-block-button,
+  body.gn-aligned.postid-647 main .hero-content .wp-block-button__link {
+    width: 100%;
+    max-width: 320px;
+    text-align: center;
+  }
+
+  body.gn-aligned.postid-647 main .hero-content .wp-block-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.gn-aligned.postid-647 main .feature-card,
+  body.gn-aligned.postid-647 main .wp-block-button__link,
+  body.gn-aligned.postid-647 main .newsletter-box input[type="submit"] {
+    transition: none;
+  }
+}

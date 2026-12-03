@@ -85,7 +85,7 @@ for (const file of walk(root)) {
     changed = true;
   }
   if (html.includes('gn-system.css?v=20261125d')) {
-    html = html.replace(/gn-system\.css\?v=20261125d/g, 'gn-system.css?v=20261125e');
+    html = html.replace(/gn-system\.css\?v=20261125d/g, 'gn-system.css?v=20261203a');
     changed = true;
   }
 

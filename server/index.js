@@ -34,6 +34,48 @@ if (typeof PORT === 'number' && (!Number.isFinite(PORT) || PORT < 0)) {
 
 const app = express();
 app.set('trust proxy', 1);
+
+// WordPress theme assets and admin-ajax stay on the live origin. Local pages
+// use the current gather.nexus markup, and root-relative /wp-* requests from
+// that markup and its scripts need to resolve or menus, images, and forms break.
+const LIVE_ORIGIN = 'https://gather.nexus';
+app.use((req, res, next) => {
+  const p = req.path;
+  const proxied = p.startsWith('/wp-content/')
+    || p.startsWith('/wp-includes/')
+    || p.startsWith('/wp-admin/')
+    || p.startsWith('/wp-json/')
+    || p === '/xmlrpc.php';
+  if (!proxied) return next();
+  if (req.method !== 'GET' && req.method !== 'HEAD' && req.method !== 'POST') return next();
+
+  const chunks = [];
+  req.on('data', (chunk) => chunks.push(chunk));
+  req.on('end', async () => {
+    try {
+      const headers = { Accept: req.headers.accept || '*/*' };
+      if (req.headers['content-type']) headers['Content-Type'] = req.headers['content-type'];
+      if (req.headers['user-agent']) headers['User-Agent'] = req.headers['user-agent'];
+      const upstream = await fetch(LIVE_ORIGIN + req.originalUrl, {
+        method: req.method,
+        headers,
+        body: req.method === 'POST' ? Buffer.concat(chunks) : undefined,
+        redirect: 'follow',
+      });
+      res.status(upstream.status);
+      const type = upstream.headers.get('content-type');
+      if (type) res.set('Content-Type', type);
+      const cache = upstream.headers.get('cache-control');
+      if (cache) res.set('Cache-Control', cache);
+      const buf = Buffer.from(await upstream.arrayBuffer());
+      res.send(buf);
+    } catch (err) {
+      if (!res.headersSent) res.status(502).json({ error: 'Live asset proxy failed' });
+    }
+  });
+  req.on('error', next);
+});
+
 app.use(express.json({ limit: '64kb' }));
 
 app.use('/api', (_req, res, next) => {
@@ -472,8 +514,15 @@ const FOLDER_PAGES = [
   'knowledge-centre/consolidation-auditability-transaction-drill-down',
   'knowledge-centre/foreign-exchange-consolidation',
   'knowledge-centre/fractional-cfo-client-report-access',
+  'knowledge-centre/fractional-cfo-multi-entity-client-onboarding',
+  'knowledge-centre/fractional-cfo-software-demo-checklist',
+  'knowledge-centre/fractional-cfo-standardise-monthly-reporting',
+  'knowledge-centre/franchise-financial-reporting-xero-quickbooks',
+  'knowledge-centre/intercompany-accounts-and-counterparties',
+  'knowledge-centre/intercompany-balances-not-matching',
   'knowledge-centre/intercompany-loan-accounting-xero-quickbooks',
   'knowledge-centre/intercompany-recharges-guide',
+  'knowledge-centre/mcp-multi-entity-finance',
   'knowledge-centre/multi-ledger-multi-entity-consolidation',
   'knowledge-centre/multi-gaap-reporting-xero-quickbooks',
   'knowledge-centre/schedule-intercompany-recharges',
@@ -492,6 +541,11 @@ FOLDER_PAGES.forEach(dir => {
     res.sendFile(file);
   };
   app.get([`/${dir}`, `/${dir}/`, `/${dir}/index.html`], redirectToDefaultReview, send);
+});
+
+// Old product URL; gather.nexus answers it with a 301 (vercel.json mirrors it).
+app.get(['/group-financial-control', '/group-financial-control/'], (_req, res) => {
+  res.redirect(301, '/intercompany-control');
 });
 
 app.get('/assets/images/complex-consolidations-homepage-visual.png', (_req, res) => {
@@ -532,10 +586,22 @@ app.use((req, res, next) => {
   const indexFile = path.resolve(ROOT, ...parts, 'index.html');
   const fromRoot = path.relative(ROOT, indexFile);
   if (fromRoot.startsWith('..') || path.isAbsolute(fromRoot)) return next();
-  if (!fs.existsSync(indexFile)) return next();
+  let pageFile = indexFile;
+  if (!fs.existsSync(indexFile)) {
+    // Clean URLs, as vercel.json serves them (cleanUrls, no trailing slash):
+    // /knowledge-centre -> knowledge-centre.html; /knowledge-centre/ redirects there.
+    if (path.extname(rel)) return next();
+    const htmlFile = path.resolve(ROOT, ...parts) + '.html';
+    if (!fs.existsSync(htmlFile) || !fs.statSync(htmlFile).isFile()) return next();
+    if (req.path.endsWith('/')) {
+      const qs = req.originalUrl.slice(req.path.length);
+      return res.redirect(308, '/' + rel + qs);
+    }
+    pageFile = htmlFile;
+  }
   return redirectToDefaultReview(req, res, () => {
     res.set('Cache-Control', 'no-store, no-cache, must-revalidate');
-    res.sendFile(indexFile);
+    res.sendFile(pageFile);
   });
 });
 
@@ -543,6 +609,10 @@ app.use(express.static(ROOT, {
   index: false,
   setHeaders: function (res, filePath) {
     if (/\.(html?|gif)$/i.test(filePath)) {
+      res.set('Cache-Control', 'no-store, no-cache, must-revalidate, max-age=0');
+      res.set('Pragma', 'no-cache');
+    }
+    if (/[\\/](refresh-align|pricing-refresh|about-page|xero-page|quickbooks-page)\.css$/i.test(filePath)) {
       res.set('Cache-Control', 'no-store, no-cache, must-revalidate, max-age=0');
       res.set('Pragma', 'no-cache');
     }

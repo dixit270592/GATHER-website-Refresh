@@ -1,0 +1,531 @@
+{
+  "summary": {
+    "restoredAt": "2026-12-02T05:16:36.422Z",
+    "pages": 87,
+    "missing": []
+  },
+  "report": [
+    {
+      "url": "https://gather.nexus/",
+      "status": "restored",
+      "file": "HomePage.html",
+      "bytes": 356160
+    },
+    {
+      "url": "https://gather.nexus/",
+      "status": "restored",
+      "file": "index.html",
+      "bytes": 356160
+    },
+    {
+      "url": "https://gather.nexus/blog/",
+      "status": "restored",
+      "file": "blog/index.html",
+      "bytes": 256478
+    },
+    {
+      "url": "https://gather.nexus/blog/from-intercompany-chaos-to-intercompany-control/",
+      "status": "restored",
+      "file": "blog/from-intercompany-chaos-to-intercompany-control/index.html",
+      "bytes": 251100
+    },
+    {
+      "url": "https://gather.nexus/blog/mayday-vs-gather-multi-entity-layer/",
+      "status": "restored",
+      "file": "blog/mayday-vs-gather-multi-entity-layer/index.html",
+      "bytes": 262574
+    },
+    {
+      "url": "https://gather.nexus/blog/quadruple-entry-accounting-multi-entity-finance/",
+      "status": "restored",
+      "file": "blog/quadruple-entry-accounting-multi-entity-finance/index.html",
+      "bytes": 253351
+    },
+    {
+      "url": "https://gather.nexus/blog/quickbooks-online-multi-entity-consolidation/",
+      "status": "restored",
+      "file": "blog/quickbooks-online-multi-entity-consolidation/index.html",
+      "bytes": 255434
+    },
+    {
+      "url": "https://gather.nexus/blog/xero-multi-entity-consolidation/",
+      "status": "restored",
+      "file": "blog/xero-multi-entity-consolidation/index.html",
+      "bytes": 254906
+    },
+    {
+      "url": "https://gather.nexus/blog/bridging-the-gaap/",
+      "status": "restored",
+      "file": "blog/bridging-the-gaap/index.html",
+      "bytes": 265017
+    },
+    {
+      "url": "https://gather.nexus/blog/intercompany-accounting-controls-month-end-close/",
+      "status": "restored",
+      "file": "blog/intercompany-accounting-controls-month-end-close/index.html",
+      "bytes": 263594
+    },
+    {
+      "url": "https://gather.nexus/blog/xero-quickbooks-multi-entity-consolidation/",
+      "status": "restored",
+      "file": "blog/xero-quickbooks-multi-entity-consolidation/index.html",
+      "bytes": 274444
+    },
+    {
+      "url": "https://gather.nexus/blog/benefits-of-multi-entity-accounting-software/",
+      "status": "restored",
+      "file": "blog/benefits-of-multi-entity-accounting-software/index.html",
+      "bytes": 260262
+    },
+    {
+      "url": "https://gather.nexus/blog/group-ledger-multi-gaap-exit-readiness/",
+      "status": "restored",
+      "file": "blog/group-ledger-multi-gaap-exit-readiness/index.html",
+      "bytes": 257124
+    },
+    {
+      "url": "https://gather.nexus/blog/gather-nexus-for-fractional-cfos/",
+      "status": "restored",
+      "file": "blog/gather-nexus-for-fractional-cfos/index.html",
+      "bytes": 251404
+    },
+    {
+      "url": "https://gather.nexus/blog/fragmented-processes-multi-entity-groups/",
+      "status": "restored",
+      "file": "blog/fragmented-processes-multi-entity-groups/index.html",
+      "bytes": 256165
+    },
+    {
+      "url": "https://gather.nexus/cookie-policy/",
+      "status": "restored",
+      "file": "cookie-policy/index.html",
+      "bytes": 213693
+    },
+    {
+      "url": "https://gather.nexus/news-latest/",
+      "status": "restored",
+      "file": "news-latest/index.html",
+      "bytes": 209775
+    },
+    {
+      "url": "https://gather.nexus/website-terms-of-use/",
+      "status": "restored",
+      "file": "website-terms-of-use/index.html",
+      "bytes": 226951
+    },
+    {
+      "url": "https://gather.nexus/for-finance-teams/",
+      "status": "restored",
+      "file": "for-finance-teams/index.html",
+      "bytes": 247491
+    },
+    {
+      "url": "https://gather.nexus/privacy-policy/",
+      "status": "restored",
+      "file": "privacy-policy/index.html",
+      "bytes": 232152
+    },
+    {
+      "url": "https://gather.nexus/intercompany-control/",
+      "status": "restored",
+      "file": "intercompany-control/index.html",
+      "bytes": 255065
+    },
+    {
+      "url": "https://gather.nexus/complex-consolidations/",
+      "status": "restored",
+      "file": "complex-consolidations/index.html",
+      "bytes": 252578
+    },
+    {
+      "url": "https://gather.nexus/group-financial-planning/",
+      "status": "restored",
+      "file": "group-financial-planning/index.html",
+      "bytes": 265090
+    },
+    {
+      "url": "https://gather.nexus/group-financial-reporting/",
+      "status": "restored",
+      "file": "group-financial-reporting/index.html",
+      "bytes": 260627
+    },
+    {
+      "url": "https://gather.nexus/about/",
+      "status": "restored",
+      "file": "about/index.html",
+      "bytes": 247456
+    },
+    {
+      "url": "https://gather.nexus/video/",
+      "status": "restored",
+      "file": "video/index.html",
+      "bytes": 211548
+    },
+    {
+      "url": "https://gather.nexus/ai/",
+      "status": "restored",
+      "file": "ai/index.html",
+      "bytes": 236300
+    },
+    {
+      "url": "https://gather.nexus/for-fractional-cfos/",
+      "status": "restored",
+      "file": "for-fractional-cfos/index.html",
+      "bytes": 247497
+    },
+    {
+      "url": "https://gather.nexus/pricing/",
+      "status": "restored",
+      "file": "pricing/index.html",
+      "bytes": 226582
+    },
+    {
+      "url": "https://gather.nexus/contact/",
+      "status": "restored",
+      "file": "contact/index.html",
+      "bytes": 238497
+    },
+    {
+      "url": "https://gather.nexus/docs/",
+      "status": "restored",
+      "file": "docs/index.html",
+      "bytes": 466411
+    },
+    {
+      "url": "https://gather.nexus/docs/group-reporting-template-option-2-pl/",
+      "status": "restored",
+      "file": "docs/group-reporting-template-option-2-pl/index.html",
+      "bytes": 442740
+    },
+    {
+      "url": "https://gather.nexus/integrations/xero/",
+      "status": "restored",
+      "file": "integrations/xero/index.html",
+      "bytes": 251144
+    },
+    {
+      "url": "https://gather.nexus/integrations/quickbooks/",
+      "status": "restored",
+      "file": "integrations/quickbooks/index.html",
+      "bytes": 252431
+    },
+    {
+      "url": "https://gather.nexus/product-updates/",
+      "status": "restored",
+      "file": "product-updates/index.html",
+      "bytes": 244636
+    },
+    {
+      "url": "https://gather.nexus/product-updates/group-ap-ar-ageing-analysis/",
+      "status": "restored",
+      "file": "product-updates/group-ap-ar-ageing-analysis/index.html",
+      "bytes": 231741
+    },
+    {
+      "url": "https://gather.nexus/product-updates/manual-fx-is-now-live-in-gather-nexus/",
+      "status": "restored",
+      "file": "product-updates/manual-fx-is-now-live-in-gather-nexus/index.html",
+      "bytes": 227319
+    },
+    {
+      "url": "https://gather.nexus/product-updates/complex-financial-consolidation/",
+      "status": "restored",
+      "file": "product-updates/complex-financial-consolidation/index.html",
+      "bytes": 230898
+    },
+    {
+      "url": "https://gather.nexus/product-updates/introducing-gather-nexus/",
+      "status": "restored",
+      "file": "product-updates/introducing-gather-nexus/index.html",
+      "bytes": 229545
+    },
+    {
+      "url": "https://gather.nexus/product-updates/gather-nexus-goes-live-with-158-currencies/",
+      "status": "restored",
+      "file": "product-updates/gather-nexus-goes-live-with-158-currencies/index.html",
+      "bytes": 228826
+    },
+    {
+      "url": "https://gather.nexus/product-updates/gather-nexus-announces-integration-with-intuit-quickbooks/",
+      "status": "restored",
+      "file": "product-updates/gather-nexus-announces-integration-with-intuit-quickbooks/index.html",
+      "bytes": 231598
+    },
+    {
+      "url": "https://gather.nexus/product-updates/gather-nexus-integrates-with-payments-platform-stripe/",
+      "status": "restored",
+      "file": "product-updates/gather-nexus-integrates-with-payments-platform-stripe/index.html",
+      "bytes": 229726
+    },
+    {
+      "url": "https://gather.nexus/product-updates/gather-platform-2-0/",
+      "status": "restored",
+      "file": "product-updates/gather-platform-2-0/index.html",
+      "bytes": 232393
+    },
+    {
+      "url": "https://gather.nexus/product-updates/intercompany-control-group-financial-reporting-updates/",
+      "status": "restored",
+      "file": "product-updates/intercompany-control-group-financial-reporting-updates/index.html",
+      "bytes": 232061
+    },
+    {
+      "url": "https://gather.nexus/lp/",
+      "status": "restored",
+      "file": "lp/index.html",
+      "bytes": 207771
+    },
+    {
+      "url": "https://gather.nexus/lp/usa_001_332026/",
+      "status": "restored",
+      "file": "lp/usa_001_332026/index.html",
+      "bytes": 133877
+    },
+    {
+      "url": "https://gather.nexus/knowledge-centre/how-to-consolidate-acquired-company/",
+      "status": "restored",
+      "file": "knowledge-centre/how-to-consolidate-acquired-company/index.html",
+      "bytes": 236793
+    },
+    {
+      "url": "https://gather.nexus/knowledge-centre/intercompany-reconciliation-recharges-faq/",
+      "status": "restored",
+      "file": "knowledge-centre/intercompany-reconciliation-recharges-faq/index.html",
+      "bytes": 253995
+    },
+    {
+      "url": "https://gather.nexus/knowledge-centre/multi-gaap-reporting-xero-quickbooks/",
+      "status": "restored",
+      "file": "knowledge-centre/multi-gaap-reporting-xero-quickbooks/index.html",
+      "bytes": 226540
+    },
+    {
+      "url": "https://gather.nexus/knowledge-centre/bulk-intercompany-recharge-setup/",
+      "status": "restored",
+      "file": "knowledge-centre/bulk-intercompany-recharge-setup/index.html",
+      "bytes": 227801
+    },
+    {
+      "url": "https://gather.nexus/knowledge-centre/schedule-intercompany-recharges/",
+      "status": "restored",
+      "file": "knowledge-centre/schedule-intercompany-recharges/index.html",
+      "bytes": 233576
+    },
+    {
+      "url": "https://gather.nexus/knowledge-centre/multi-ledger-multi-entity-consolidation/",
+      "status": "restored",
+      "file": "knowledge-centre/multi-ledger-multi-entity-consolidation/index.html",
+      "bytes": 237031
+    },
+    {
+      "url": "https://gather.nexus/knowledge-centre/fractional-cfo-client-report-access/",
+      "status": "restored",
+      "file": "knowledge-centre/fractional-cfo-client-report-access/index.html",
+      "bytes": 227768
+    },
+    {
+      "url": "https://gather.nexus/knowledge-centre/group-financial-reporting/",
+      "status": "restored",
+      "file": "knowledge-centre/group-financial-reporting/index.html",
+      "bytes": 284156
+    },
+    {
+      "url": "https://gather.nexus/knowledge-centre/mcp-multi-entity-finance/",
+      "status": "restored",
+      "file": "knowledge-centre/mcp-multi-entity-finance/index.html",
+      "bytes": 225503
+    },
+    {
+      "url": "https://gather.nexus/knowledge-centre/group-financial-planning/",
+      "status": "restored",
+      "file": "knowledge-centre/group-financial-planning/index.html",
+      "bytes": 246244
+    },
+    {
+      "url": "https://gather.nexus/knowledge-centre/intercompany-control/",
+      "status": "restored",
+      "file": "knowledge-centre/intercompany-control/index.html",
+      "bytes": 264517
+    },
+    {
+      "url": "https://gather.nexus/knowledge-centre/gather-vs-fathom/",
+      "status": "restored",
+      "file": "knowledge-centre/gather-vs-fathom/index.html",
+      "bytes": 233063
+    },
+    {
+      "url": "https://gather.nexus/knowledge-centre/intercompany-loan-accounting-xero-quickbooks/",
+      "status": "restored",
+      "file": "knowledge-centre/intercompany-loan-accounting-xero-quickbooks/index.html",
+      "bytes": 230136
+    },
+    {
+      "url": "https://gather.nexus/knowledge-centre/group-budget-actual-common-reporting-structure/",
+      "status": "restored",
+      "file": "knowledge-centre/group-budget-actual-common-reporting-structure/index.html",
+      "bytes": 234875
+    },
+    {
+      "url": "https://gather.nexus/knowledge-centre/unified-intercompany-recharges-reconciliations-eliminations/",
+      "status": "restored",
+      "file": "knowledge-centre/unified-intercompany-recharges-reconciliations-eliminations/index.html",
+      "bytes": 239100
+    },
+    {
+      "url": "https://gather.nexus/knowledge-centre/intercompany-recharges-guide/",
+      "status": "restored",
+      "file": "knowledge-centre/intercompany-recharges-guide/index.html",
+      "bytes": 243247
+    },
+    {
+      "url": "https://gather.nexus/knowledge-centre/xero-tracking-categories-quickbooks-class-consolidation/",
+      "status": "restored",
+      "file": "knowledge-centre/xero-tracking-categories-quickbooks-class-consolidation/index.html",
+      "bytes": 237961
+    },
+    {
+      "url": "https://gather.nexus/knowledge-centre/franchise-financial-reporting-xero-quickbooks/",
+      "status": "restored",
+      "file": "knowledge-centre/franchise-financial-reporting-xero-quickbooks/index.html",
+      "bytes": 227443
+    },
+    {
+      "url": "https://gather.nexus/knowledge-centre/consolidation-auditability-transaction-drill-down/",
+      "status": "restored",
+      "file": "knowledge-centre/consolidation-auditability-transaction-drill-down/index.html",
+      "bytes": 238890
+    },
+    {
+      "url": "https://gather.nexus/knowledge-centre/aggregation-vs-consolidation/",
+      "status": "restored",
+      "file": "knowledge-centre/aggregation-vs-consolidation/index.html",
+      "bytes": 238073
+    },
+    {
+      "url": "https://gather.nexus/knowledge-centre/consolidation-working-papers-explained/",
+      "status": "restored",
+      "file": "knowledge-centre/consolidation-working-papers-explained/index.html",
+      "bytes": 237696
+    },
+    {
+      "url": "https://gather.nexus/knowledge-centre/gather-nexus-vs-spotlight-reporting/",
+      "status": "restored",
+      "file": "knowledge-centre/gather-nexus-vs-spotlight-reporting/index.html",
+      "bytes": 230793
+    },
+    {
+      "url": "https://gather.nexus/knowledge-centre/group-budget-vs-actual-analysis/",
+      "status": "restored",
+      "file": "knowledge-centre/group-budget-vs-actual-analysis/index.html",
+      "bytes": 234050
+    },
+    {
+      "url": "https://gather.nexus/knowledge-centre/build-group-budget-xero-quickbooks/",
+      "status": "restored",
+      "file": "knowledge-centre/build-group-budget-xero-quickbooks/index.html",
+      "bytes": 234364
+    },
+    {
+      "url": "https://gather.nexus/knowledge-centre/gather-vs-joiin/",
+      "status": "restored",
+      "file": "knowledge-centre/gather-vs-joiin/index.html",
+      "bytes": 230423
+    },
+    {
+      "url": "https://gather.nexus/knowledge-centre/financial-consolidation-xero-quickbooks-guide/",
+      "status": "restored",
+      "file": "knowledge-centre/financial-consolidation-xero-quickbooks-guide/index.html",
+      "bytes": 238947
+    },
+    {
+      "url": "https://gather.nexus/knowledge-centre/map-charts-of-accounts-group-reporting/",
+      "status": "restored",
+      "file": "knowledge-centre/map-charts-of-accounts-group-reporting/index.html",
+      "bytes": 229300
+    },
+    {
+      "url": "https://gather.nexus/knowledge-centre/our-unified-platform/",
+      "status": "restored",
+      "file": "knowledge-centre/our-unified-platform/index.html",
+      "bytes": 231227
+    },
+    {
+      "url": "https://gather.nexus/knowledge-centre/fractional-cfos-outsourced-finance/",
+      "status": "restored",
+      "file": "knowledge-centre/fractional-cfos-outsourced-finance/index.html",
+      "bytes": 230874
+    },
+    {
+      "url": "https://gather.nexus/knowledge-centre/gather-ai-and-mcp/",
+      "status": "restored",
+      "file": "knowledge-centre/gather-ai-and-mcp/index.html",
+      "bytes": 234635
+    },
+    {
+      "url": "https://gather.nexus/knowledge-centre/transfer-pricing-intercompany-accounting-guide/",
+      "status": "restored",
+      "file": "knowledge-centre/transfer-pricing-intercompany-accounting-guide/index.html",
+      "bytes": 238201
+    },
+    {
+      "url": "https://gather.nexus/knowledge-centre/manual-vs-automated-intercompany-accounting/",
+      "status": "restored",
+      "file": "knowledge-centre/manual-vs-automated-intercompany-accounting/index.html",
+      "bytes": 232080
+    },
+    {
+      "url": "https://gather.nexus/knowledge-centre/foreign-exchange-consolidation/",
+      "status": "restored",
+      "file": "knowledge-centre/foreign-exchange-consolidation/index.html",
+      "bytes": 236102
+    },
+    {
+      "url": "https://gather.nexus/knowledge-centre/intercompany-reconciliation-guide/",
+      "status": "restored",
+      "file": "knowledge-centre/intercompany-reconciliation-guide/index.html",
+      "bytes": 255303
+    },
+    {
+      "url": "https://gather.nexus/knowledge-centre/gather-nexus-vs-translucent/",
+      "status": "restored",
+      "file": "knowledge-centre/gather-nexus-vs-translucent/index.html",
+      "bytes": 231933
+    },
+    {
+      "url": "https://gather.nexus/knowledge-centre/gather-vs-mayday/",
+      "status": "restored",
+      "file": "knowledge-centre/gather-vs-mayday/index.html",
+      "bytes": 268210
+    },
+    {
+      "url": "https://gather.nexus/blog/category/consolidated-planning/",
+      "status": "restored",
+      "file": "blog/category/consolidated-planning/index.html",
+      "bytes": 210829
+    },
+    {
+      "url": "https://gather.nexus/docs-category/group-financial-reporting/",
+      "status": "restored",
+      "file": "docs-category/group-financial-reporting/index.html",
+      "bytes": 427229
+    },
+    {
+      "url": "https://gather.nexus/docs-category/group-financial-reporting/group-reporting-templates/",
+      "status": "restored",
+      "file": "docs-category/group-financial-reporting/group-reporting-templates/index.html",
+      "bytes": 424854
+    },
+    {
+      "url": "https://gather.nexus/docs-category/grt/",
+      "status": "restored",
+      "file": "docs-category/grt/index.html",
+      "bytes": 423501
+    },
+    {
+      "url": "https://gather.nexus/blog/author/howard/",
+      "status": "restored",
+      "file": "blog/author/howard/index.html",
+      "bytes": 252953
+    }
+  ]
+}

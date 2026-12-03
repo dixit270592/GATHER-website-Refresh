@@ -556,10 +556,14 @@ body.journey-lightbox-open { overflow: hidden; }
   .gn-header-inner { gap: var(--gn-s4); }
   .gn-nav-link, .gn-nav-trigger { padding: 0 9px; }
 }
-@media (max-width: 1080px) {
+/* Eight nav items, Login and the trial button only fit on one row from 1200px,
+   so the drawer serves every width below that (page-extensions.js matches). */
+@media (max-width: 1199px) {
   .gn-nav, .gn-login { display: none; }
   .gn-menu-toggle { display: inline-flex; }
   .gn-header-inner { justify-content: space-between; }
+}
+@media (max-width: 1080px) {
   .gn-footer-top { grid-template-columns: 1fr; gap: var(--gn-s7); }
 }
 @media (max-width: 1024px) {

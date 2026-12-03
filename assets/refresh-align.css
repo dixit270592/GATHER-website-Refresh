@@ -1,0 +1,972 @@
+/* Aligns pages that are not the four locked reference routes with the
+   live reference language: Instrument Sans, ink #0a1b30, teal #2d7261,
+   16px cards, pill buttons. Reference pages are not linked to this file.
+   Copy, links, and form fields are not changed here. */
+
+body.gn-aligned {
+  background: #fff;
+  color: #0a1b30;
+}
+
+/* ---------- Local shell pages (compare, legacy modules) ---------- */
+/* Legacy WP theme header: stay fixed while scrolling (overrides inline sticky). */
+body.gn-aligned > header.main-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 9999;
+  background: #fff;
+}
+body.gn-aligned:has(> header.main-header) {
+  --gn-main-header-h: 80px;
+  padding-top: var(--gn-main-header-h);
+}
+
+body.gn-aligned.gn-shell {
+  --gn-font: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  --gn-ink: #0a1b30;
+  --gn-ink-2: #3d5166;
+  --gn-teal: #2d7261;
+  --gn-teal-deep: #1d5449;
+  --font: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  --ink: #0a1b30;
+  --teal: #2d7261;
+  --teal-deep: #1d5449;
+  --text-mid: #3d5166;
+  font-family: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+body.gn-aligned.gn-shell :where(button, input, textarea, select) {
+  font-family: inherit;
+}
+
+body.gn-aligned.gn-shell .gn-btn {
+  border-radius: 100px;
+  font-weight: 600;
+}
+
+body.gn-aligned.gn-shell h1,
+body.gn-aligned.gn-shell .post-title {
+  color: #0a1b30;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.19;
+}
+
+body.gn-aligned.gn-shell :focus-visible {
+  outline: 2px solid #2d7261;
+  outline-offset: 3px;
+}
+
+/* ---------- Shared content rhythm on the live theme ---------- */
+body.gn-aligned main .page-title,
+body.gn-aligned main .page-title-text,
+body.gn-aligned main .hero-title,
+body.gn-aligned main .post-title,
+body.gn-aligned .listing-page-title {
+  color: #0a1b30;
+  letter-spacing: -0.02em;
+}
+
+/* Dark bands (.call-to-action, .home-cta-box) and headings the theme marks
+   .white-text (the paid landing page CTA) keep their white headings. */
+body.gn-aligned main .h2-title:not(.call-to-action *, .home-cta-box *, .white-text),
+body.gn-aligned main h2.wp-block-heading:not(.call-to-action *, .home-cta-box *, .white-text) {
+  color: #0a1b30;
+  letter-spacing: -0.022em;
+}
+
+body.gn-aligned main .feature-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 4px 16px rgba(10, 27, 48, 0.04);
+  transition: transform 160ms cubic-bezier(0.2, 0, 0, 1), box-shadow 160ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+body.gn-aligned main .feature-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(10, 27, 48, 0.08);
+}
+
+body.gn-aligned .blog-listing.card {
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 4px 16px rgba(10, 27, 48, 0.04);
+  overflow: hidden;
+  transition: transform 160ms cubic-bezier(0.2, 0, 0, 1), box-shadow 160ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+body.gn-aligned .blog-listing.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(10, 27, 48, 0.08);
+}
+
+body.gn-aligned .blog-listing .card-img-top {
+  border-radius: 0;
+}
+
+body.gn-aligned .blog-listing-title {
+  color: #0a1b30;
+  letter-spacing: -0.02em;
+}
+
+/* Long legal pages: one readable measure. */
+body.gn-aligned.page-id-681 main .wp-block-column.container,
+body.gn-aligned.page-id-684 main .wp-block-column.container,
+body.gn-aligned.page-id-686 main .wp-block-column.container {
+  max-width: 820px;
+}
+
+body.gn-aligned.page-id-681 main .wp-block-column.container p,
+body.gn-aligned.page-id-684 main .wp-block-column.container p,
+body.gn-aligned.page-id-686 main .wp-block-column.container p {
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+
+body.gn-aligned.single-post main .post-title,
+body.gn-aligned.single-product-updates main .post-title,
+body.gn-aligned.single-knowledge-centre main .hero-title {
+  font-weight: 700;
+  line-height: 1.19;
+}
+
+/* Contact and newsletter fields */
+body.gn-aligned main input[type="text"],
+body.gn-aligned main input[type="email"],
+body.gn-aligned main input[type="tel"],
+body.gn-aligned main input[type="url"],
+body.gn-aligned main textarea,
+body.gn-aligned main select {
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  color: #0a1b30;
+  background: #fff;
+}
+
+body.gn-aligned main input:focus-visible,
+body.gn-aligned main textarea:focus-visible,
+body.gn-aligned main select:focus-visible,
+body.gn-aligned main a:focus-visible,
+body.gn-aligned main button:focus-visible {
+  outline: 2px solid #2d7261;
+  outline-offset: 3px;
+}
+
+body.gn-aligned main .medium-green-btn,
+body.gn-aligned main .wp-block-button__link,
+body.gn-aligned main input[type="submit"],
+body.gn-aligned main button[type="submit"] {
+  border-radius: 100px;
+}
+
+/* Paid landing page uses a different family. Match the reference type. */
+body.gn-aligned.single-lp {
+  font-family: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+body.gn-aligned.single-lp :where(button, input, textarea, select) {
+  font-family: inherit;
+}
+
+@media (max-width: 781px) {
+  body.gn-aligned .blog-listing.card:hover,
+  body.gn-aligned main .feature-card:hover {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.gn-aligned main .feature-card,
+  body.gn-aligned .blog-listing.card {
+    transition: none;
+  }
+}
+
+/* The product panel is 720px and was centered on Modules, so its left edge
+   sat outside the viewport. Anchor it to the Modules item instead. */
+@media (min-width: 1200px) {
+  body.gn-aligned.gn-shell .gn-nav-item:first-child > .gn-nav-panel--product {
+    left: 0;
+    right: auto;
+    transform: none;
+  }
+
+  body.gn-aligned.gn-shell .gn-nav-item.is-open:first-child > .gn-nav-panel--product,
+  body.gn-aligned.gn-shell .gn-nav-item:first-child:hover > .gn-nav-panel--product {
+    left: 0;
+    right: auto;
+    transform: none;
+    opacity: 1;
+    visibility: visible;
+  }
+}
+
+/* Eight-item Modules nav fits beside the logo and trial button. */
+@media (min-width: 1200px) {
+  body.gn-aligned.gn-shell .gn-header-inner {
+    gap: 16px;
+  }
+
+  body.gn-aligned.gn-shell .gn-nav-link,
+  body.gn-aligned.gn-shell .gn-nav-trigger {
+    padding: 0 8px;
+    font-size: 0.875rem;
+  }
+
+  body.gn-aligned.gn-shell .gn-header-actions .gn-btn--sm {
+    padding: 0 14px;
+    font-size: 0.875rem;
+  }
+}
+
+/* Docs archives: same card and field language as the reference pages. */
+body.gn-aligned .betterdocs-single-category-inner {
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 4px 16px rgba(10, 27, 48, 0.04);
+  overflow: hidden;
+}
+
+body.gn-aligned .betterdocs-category-title,
+body.gn-aligned .betterdocs-category-title a {
+  color: #0a1b30 !important;
+  letter-spacing: -0.02em;
+}
+
+body.gn-aligned .betterdocs-searchform-input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+body.gn-aligned .betterdocs-search-field {
+  flex: 1;
+  width: 100%;
+  min-height: 48px;
+  padding: 0 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  color: #0a1b30;
+}
+
+body.gn-aligned .betterdocs-search-submit {
+  border-radius: 100px;
+}
+
+body.gn-aligned .docs-search-loader {
+  display: none;
+}
+
+body.gn-aligned .betterdocs-category-header-inner .betterdocs-category-items-counts {
+  display: inline-flex;
+  width: auto;
+  margin-top: 8px;
+  padding: 0;
+  background: transparent !important;
+}
+
+body.gn-aligned .betterdocs-category-header-inner .betterdocs-category-items-counts span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.5rem;
+  height: 1.5rem;
+  padding: 0 6px;
+  border-radius: 100px;
+  background: #2d7261 !important;
+  color: #fff !important;
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+body.gn-aligned .betterdocs-articles-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+body.gn-aligned .betterdocs-articles-list li svg {
+  width: 15px;
+  height: 15px;
+  flex: none;
+}
+
+body.gn-aligned .betterdocs-faq-iconplus,
+body.gn-aligned .betterdocs-faq-iconminus {
+  width: 16px;
+  height: 16px;
+  flex: none;
+}
+
+body.gn-aligned .betterdocs-faq-post .betterdocs-faq-iconminus {
+  display: none;
+}
+
+body.gn-aligned .betterdocs-faq-post.active .betterdocs-faq-iconplus {
+  display: none;
+}
+
+body.gn-aligned .betterdocs-faq-post.active .betterdocs-faq-iconminus {
+  display: inline;
+}
+
+body.gn-aligned .betterdocs-faq-title-tag,
+body.gn-aligned .betterdocs-entry-title {
+  color: #0a1b30 !important;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-transform: none !important;
+}
+
+/* Paid landing page: reference type, cards, and no glow. */
+body.gn-aligned.single-lp .content,
+body.gn-aligned.single-lp .content * {
+  font-family: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+body.gn-aligned.single-lp .level-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(10, 27, 48, 0.04);
+}
+
+body.gn-aligned.single-lp .industries-section {
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+}
+
+body.gn-aligned.single-lp .industries-box-header {
+  border-radius: 16px 16px 0 0;
+}
+
+body.gn-aligned.single-lp .industries-footer-text {
+  border-radius: 0 0 16px 16px;
+}
+
+body.gn-aligned.single-lp .gpw-card {
+  border-color: #e2e8f0;
+  box-shadow: 0 4px 16px rgba(10, 27, 48, 0.04);
+}
+
+body.gn-aligned.single-lp .why-team-switch-text::before {
+  box-shadow: none;
+}
+
+/* Header actions sit outside main, so the page's 6px radius still applied there. */
+body.gn-aligned.single-lp .medium-green-btn,
+body.gn-aligned.single-lp .wp-block-button__link,
+body.gn-aligned.single-lp .blue-btn,
+body.gn-aligned.single-lp input[type="submit"] {
+  border-radius: 100px;
+}
+
+body.gn-aligned.single-lp .medium-green-btn:hover,
+body.gn-aligned.single-lp .wp-block-button__link:hover {
+  background-color: #1d5449;
+  border-color: #1d5449;
+  color: #fff;
+}
+
+body.gn-aligned.single-lp h1 {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+/* =====================================================================
+   Legacy theme components on the remaining pages, restyled to the values
+   measured on the reference pages (2026-12-02):
+   ink #0a1b30, body #4a5b70, teal #2d7261, band #f6f8fb, card 16px,
+   closing CTA = home-cta-box. Copy and markup are unchanged.
+   ===================================================================== */
+
+/* ---------- Page header: centred title and breadcrumb ---------- */
+body.gn-aligned main .page-title-text {
+  color: #0a1b30;
+  font-size: clamp(2rem, 1.35rem + 2.2vw, 2.8125rem);
+  font-weight: 700;
+  line-height: 1.19;
+  letter-spacing: -0.02em;
+}
+
+body.gn-aligned main .breadcrumb {
+  justify-content: center;
+  padding-left: 0;
+  font-size: 0.875rem;
+  color: #4a5b70;
+}
+
+body.gn-aligned main .breadcrumb-item,
+body.gn-aligned main .breadcrumb-item a {
+  color: #4a5b70;
+  text-decoration: none;
+}
+
+body.gn-aligned main .breadcrumb-item a:hover {
+  color: #2d7261;
+}
+
+body.gn-aligned main .breadcrumb-item.active {
+  color: #0a1b30;
+  font-weight: 600;
+}
+
+/* Pricing: the flat grey banner becomes the reference section band. */
+body.gn-aligned main .banner-color-box {
+  border: 1px solid #e2e8f0;
+  border-radius: 24px;
+  background: #f6f8fb;
+}
+
+/* ---------- Closing CTA band: match the reference home-cta-box ---------- */
+body.gn-aligned main .call-to-action {
+  background: #0a1b30;
+}
+
+body.gn-aligned main .call-to-action .h2-title,
+body.gn-aligned main .call-to-action h2 {
+  color: #fff;
+  font-size: clamp(1.75rem, 1.2rem + 2vw, 2.7rem);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.022em;
+}
+
+body.gn-aligned main .call-to-action p {
+  color: #c5d1e0;
+}
+
+body.gn-aligned main .call-to-action .small-no-credit-card-text {
+  color: #8fa0b8;
+}
+
+/* ---------- Body copy on the remaining WordPress pages ---------- */
+body.gn-aligned:is(.page-id-602, .page-id-610, .page-id-612, .page-id-681, .page-id-684, .page-id-686, .single-integrations)
+  main :is(p, li):not(.call-to-action *):not(.home-cta-box *):not(.small-no-credit-card-text):not(.home-no-card-text) {
+  color: #4a5b70;
+  line-height: 1.7;
+}
+
+body.gn-aligned:is(.page-id-602, .page-id-610, .page-id-612, .page-id-681, .page-id-684, .page-id-686, .single-integrations)
+  main :is(p, li) strong:not(.call-to-action *):not(.home-cta-box *) {
+  color: #0a1b30;
+}
+
+/* ---------- Integrations: grey block becomes the reference band ---------- */
+body.gn-aligned.single-integrations main .what-gather-does {
+  border: 1px solid #e2e8f0;
+  border-radius: 24px;
+  background: #f6f8fb;
+}
+
+/* ---------- Contact: form and details as reference cards ---------- */
+body.gn-aligned.page-id-600 main .nf-form-cont {
+  box-sizing: border-box;
+  align-self: stretch;
+  width: 100%;
+  padding: 32px;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 4px 16px rgba(10, 27, 48, 0.04);
+}
+
+body.gn-aligned.page-id-600 main .nf-form-cont .nf-field-label label {
+  color: #0a1b30;
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+body.gn-aligned.page-id-600 main .nf-form-cont .nf-form-fields-required {
+  color: #4a5b70;
+  font-size: 0.875rem;
+}
+
+body.gn-aligned.page-id-600 main .nf-form-cont .nf-field-element :is(input[type="text"], input[type="email"], input[type="tel"], textarea) {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 14px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  background: #fff;
+  color: #0a1b30;
+  font: inherit;
+  transition: border-color 160ms cubic-bezier(0.2, 0, 0, 1), box-shadow 160ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+body.gn-aligned.page-id-600 main .nf-form-cont .nf-field-element textarea {
+  min-height: 140px;
+}
+
+body.gn-aligned.page-id-600 main .nf-form-cont .nf-field-element :is(input, textarea):focus {
+  border-color: #2d7261;
+  box-shadow: 0 0 0 3px rgba(45, 114, 97, 0.15);
+  outline: none;
+}
+
+/* The theme sets this button with !important (.form-box .nf-form-content ...),
+   so the reference values need it too. */
+body.gn-aligned.page-id-600 main .nf-form-cont input[type="button"],
+body.gn-aligned.page-id-600 main .nf-form-cont input[type="submit"] {
+  min-height: 48px;
+  padding: 0 32px !important;
+  border: 1px solid #2d7261 !important;
+  border-radius: 100px !important;
+  background: #2d7261 !important;
+  color: #fff !important;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 160ms cubic-bezier(0.2, 0, 0, 1), border-color 160ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+body.gn-aligned.page-id-600 main .nf-form-cont input[type="button"]:hover,
+body.gn-aligned.page-id-600 main .nf-form-cont input[type="submit"]:hover {
+  border-color: #1d5449 !important;
+  background: #1d5449 !important;
+}
+
+body.gn-aligned.page-id-600 main .nf-form-cont input[type="button"]:focus-visible {
+  outline: 2px solid #2d7261;
+  outline-offset: 3px;
+}
+
+body.gn-aligned.page-id-600 main .right-box-contact {
+  padding: 32px;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  background: #f6f8fb;
+}
+
+body.gn-aligned.page-id-600 main .right-box-contact .address-text {
+  color: #4a5b70;
+  line-height: 1.6;
+}
+
+/* ---------- Video library: reference type in place of Lexend ---------- */
+body.gn-aligned.page-template-page-videos main,
+body.gn-aligned.page-template-page-videos main :is(h1, h2, h3, h4, p, span, a, button, input, div),
+body.gn-aligned.page-template-page-videos .video-modal :is(h1, h2, h3, h4, p, span, a, button, div) {
+  font-family: "Instrument Sans", ui-sans-serif, system-ui, sans-serif !important;
+}
+
+body.gn-aligned.page-template-page-videos main :is(h1, h2, h3, h4) {
+  color: #0a1b30;
+  letter-spacing: -0.02em;
+}
+
+body.gn-aligned.page-template-page-videos main .hero-section h1 {
+  font-size: clamp(2rem, 1.35rem + 2.2vw, 2.8125rem);
+  font-weight: 700;
+  line-height: 1.19;
+}
+
+body.gn-aligned.page-template-page-videos main .hero-section p {
+  color: #4a5b70;
+}
+
+@media (max-width: 781px) {
+  body.gn-aligned.page-id-600 main .nf-form-cont,
+  body.gn-aligned.page-id-600 main .right-box-contact {
+    padding: 24px 20px;
+  }
+}
+
+/* ---------- Pages rebuilt in the reference structure (.gn-rebuilt) ----------
+   Markup uses the reference components (hero-content, feature-card,
+   content-grid-bg, check-list-box, home-cta-box) from the shared theme CSS.
+   Only the alignment those components need on these pages is set here. */
+body.gn-aligned main .gn-rebuilt .hero-content .breadcrumb {
+  justify-content: flex-start;
+  margin: 0 0 24px;
+}
+
+/* Two-column hero: the note sits under the left-aligned button. Below 992px
+   the theme stacks the hero and centres the button, and the note with it. */
+@media (min-width: 992px) {
+  body.gn-aligned main .gn-rebuilt .hero-content .small-no-credit-card-text {
+    margin-left: 0;
+  }
+}
+
+body.gn-aligned main .gn-rebuilt .home-cta-box .cta-p {
+  margin-inline: auto;
+}
+
+body.gn-aligned main .gn-rebuilt .gn-intro-title {
+  max-width: 980px;
+  margin-inline: auto;
+  font-size: clamp(1.625rem, 1.1rem + 1.6vw, 2.125rem);
+  line-height: 1.2;
+}
+
+body.gn-aligned main .gn-rebuilt .gn-card-row {
+  margin-top: 40px;
+  gap: 20px;
+}
+
+@media (max-width: 781px) {
+  body.gn-aligned main .gn-rebuilt .gn-card-row {
+    gap: 14px;
+  }
+}
+
+/* =====================================================================
+   For Finance Teams (page-id-610): rebuilt on the reference components
+   (split hero, benefit cards, alternating bands, checklist splits,
+   home CTA). Copy, images, links, and the newsletter form are unchanged.
+   ===================================================================== */
+
+/* The trial note sits under the left-aligned hero button. */
+body.gn-aligned.page-id-610 main .gn-rebuilt .hero-content .small-no-credit-card-text {
+  width: auto;
+  max-width: 16rem;
+  margin-left: 0;
+  margin-right: 0;
+  text-align: left;
+}
+
+/* The second intro heading is a lead, not a second page title. */
+body.gn-aligned.page-id-610 main .gn-intro-lead {
+  max-width: 860px;
+  margin: 0 auto 16px;
+  color: #3d5166;
+  font-size: clamp(1.125rem, 1rem + 0.4vw, 1.375rem);
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: -0.012em;
+  text-align: center;
+  text-wrap: balance;
+}
+
+body.gn-aligned.page-id-610 main .gn-intro-copy {
+  max-width: 760px;
+  margin: 0 auto;
+  color: #4a5b70;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* Four sentence-length benefits read as a 2×2 grid, not four narrow columns. */
+body.gn-aligned.page-id-610 main .gn-rebuilt .gn-card-row {
+  flex-wrap: wrap !important;
+  align-items: stretch !important;
+}
+
+body.gn-aligned.page-id-610 main .gn-rebuilt .gn-card-row > .wp-block-column {
+  flex: 1 1 calc(50% - 20px) !important;
+  max-width: calc(50% - 10px);
+}
+
+body.gn-aligned.page-id-610 main .gn-rebuilt .feature-card-text {
+  font-size: 0.96875rem;
+  line-height: 1.6;
+}
+
+/* Screenshots use the reference media card. */
+body.gn-aligned.page-id-610 main .gn-rebuilt .gn-split-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 12px 28px rgba(10, 27, 48, 0.08);
+}
+
+body.gn-aligned.page-id-610 main .gn-rebuilt .check-list-box li {
+  color: #0a1b30;
+  line-height: 1.55;
+}
+
+body.gn-aligned.page-id-610 main .gn-rebuilt .check-list-box ul {
+  margin: 10px 0 4px;
+}
+
+body.gn-aligned.page-id-610 main .gn-rebuilt .check-list-box li li {
+  margin-bottom: 8px;
+}
+
+/* The features list is long, so the illustration stays at the top. */
+body.gn-aligned.page-id-610 main .gn-features .gn-split {
+  align-items: flex-start !important;
+}
+
+body.gn-aligned.page-id-610 main .gn-features .h2-title {
+  margin-bottom: 8px;
+}
+
+@media (max-width: 781px) {
+  body.gn-aligned.page-id-610 main .gn-rebuilt .gn-card-row > .wp-block-column {
+    flex-basis: 100% !important;
+    max-width: 100%;
+  }
+
+  body.gn-aligned.page-id-610 main .gn-rebuilt .gn-split-media img {
+    box-shadow: 0 8px 20px rgba(10, 27, 48, 0.06);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.gn-aligned.page-id-610 main .gn-rebuilt .feature-card {
+    transition: none;
+  }
+}
+
+/* Wide comparison tables scroll inside their wrapper on small screens. The
+   markup uses Bootstrap's .table-responsive, which the theme never defined, so
+   a 650px table pushed the whole page sideways on phones. */
+body.gn-aligned .table-responsive {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* ---------- Review fixes, 2026-12-03 ---------- */
+
+/* Shell header (Knowledge Centre, compare, modules): two-word items such as
+   "Fractional CFOs" wrapped onto two lines. The full row shows from 1200px
+   (narrower widths use the drawer, see gn-system.css) and fits on one line
+   with this spacing. */
+@media (min-width: 1200px) {
+  body.gn-aligned.gn-shell .gn-header-inner {
+    gap: 12px;
+    padding-inline: 24px;
+  }
+
+  body.gn-aligned.gn-shell .gn-nav-link,
+  body.gn-aligned.gn-shell .gn-nav-trigger {
+    padding: 0 6px;
+    font-size: 0.8125rem;
+    white-space: nowrap;
+  }
+
+  body.gn-aligned.gn-shell .gn-header-actions .gn-btn--sm {
+    white-space: nowrap;
+  }
+}
+
+/* Contact: the form had a third of the row and the short details card two
+   thirds. Give the form the larger share. */
+@media (min-width: 782px) {
+  body.gn-aligned.page-id-600 main .wp-block-column.form-box {
+    flex-basis: 56% !important;
+  }
+
+  body.gn-aligned.page-id-600 main .wp-block-column.right-box-contact {
+    flex-basis: 44% !important;
+  }
+}
+
+/* About ends on the dark CTA band; the footer's top margin left a white strip
+   between two dark blocks. */
+body.gn-aligned.page-id-602 > footer.footer-bg {
+  margin-top: 0;
+}
+
+/* ---------- Docs (BetterDocs) ---------- */
+/* Archive: the category grid and FAQ ran edge to edge. */
+body.gn-aligned .betterdocs-docs-archive-wrapper .betterdocs-category-grid-wrapper,
+body.gn-aligned .betterdocs-docs-archive-wrapper .betterdocs-faq-wrapper {
+  box-sizing: border-box;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: 20px;
+}
+
+body.gn-aligned .betterdocs-faq-section-title {
+  margin: 56px 0 24px !important;
+  color: #0a1b30 !important;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+/* Plugin blue accents become the reference border grey and teal. */
+body.gn-aligned .betterdocs-category-header-inner {
+  border-bottom-color: #e2e8f0 !important;
+}
+
+body.gn-aligned :is(.betterdocs-breadcrumb, .betterdocs-breadcrumb-list) a:hover,
+body.gn-aligned .betterdocs-breadcrumb-item.current,
+body.gn-aligned .betterdocs-breadcrumb-item.current span {
+  color: #2d7261 !important;
+}
+
+body.gn-aligned .betterdocs-content-wrapper .betterdocs-entry-title {
+  color: #0a1b30 !important;
+}
+
+@media (max-width: 781px) {
+  body.gn-aligned .betterdocs-docs-archive-wrapper .betterdocs-category-grid-wrapper,
+  body.gn-aligned .betterdocs-docs-archive-wrapper .betterdocs-faq-wrapper {
+    padding-inline: 16px;
+  }
+
+  body.gn-aligned .betterdocs-faq-section-title {
+    margin-top: 40px !important;
+    font-size: 1.75rem;
+  }
+}
+
+/* Posts list four related posts in a three-column grid, leaving one card alone
+   on a second row. With exactly four: one row from 1200px, two by two below. */
+@media (min-width: 992px) {
+  body.gn-aligned aside.related-posts .row > :first-child:nth-last-child(4),
+  body.gn-aligned aside.related-posts .row > :first-child:nth-last-child(4) ~ * {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+}
+
+@media (min-width: 1200px) {
+  body.gn-aligned aside.related-posts .row > :first-child:nth-last-child(4),
+  body.gn-aligned aside.related-posts .row > :first-child:nth-last-child(4) ~ * {
+    flex: 0 0 25%;
+    max-width: 25%;
+  }
+}
+
+/* ---------- Content fixes, 2026-12-03 ---------- */
+
+/* Docs home: page heading added above the search. */
+body.gn-aligned .betterdocs-archive-heading {
+  box-sizing: border-box;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 56px 20px 8px;
+  text-align: center;
+}
+
+body.gn-aligned .betterdocs-archive-title,
+body.gn-aligned h1.betterdocs-entry-heading {
+  margin: 0;
+  color: #0a1b30;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+body.gn-aligned .betterdocs-archive-title {
+  font-size: clamp(2rem, 1.4rem + 2vw, 2.75rem);
+}
+
+/* News: the newsletter heading became the page h1; latest posts follow it. */
+body.gn-aligned.page-id-2307 main h1.newsletter-title {
+  color: #0a1b30;
+  letter-spacing: -0.02em;
+}
+
+body.gn-aligned.page-id-2307 .news-latest-section {
+  padding-top: 56px;
+}
+
+body.gn-aligned.page-id-2307 .news-latest-section:last-child {
+  padding-bottom: 72px;
+}
+
+body.gn-aligned.page-id-2307 .news-latest-head {
+  gap: 8px 24px;
+  margin-bottom: 24px;
+}
+
+body.gn-aligned.page-id-2307 .news-latest-title {
+  margin: 0;
+  color: #0a1b30;
+  font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+body.gn-aligned.page-id-2307 .news-latest-all {
+  color: #2d7261;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+body.gn-aligned.page-id-2307 .news-latest-all::after {
+  content: ' \2192';
+}
+
+body.gn-aligned.page-id-2307 .news-latest-all:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 781px) {
+  body.gn-aligned .betterdocs-archive-heading {
+    padding: 40px 16px 4px;
+  }
+
+  body.gn-aligned.page-id-2307 .news-latest-section {
+    padding-top: 40px;
+  }
+
+  body.gn-aligned.page-id-2307 .news-latest-section:last-child {
+    padding-bottom: 48px;
+  }
+}
+
+/* Docs home: the heading shares the search band instead of sitting on a
+   white strip above it. */
+body.gn-aligned .betterdocs-archive-heading {
+  max-width: none;
+  padding-bottom: 0;
+  background: #f7f7f7;
+}
+
+body.gn-aligned .betterdocs-archive-heading + .betterdocs-search-form-wrapper {
+  padding-top: 24px;
+}
+
+/* News: "All ..." link sits at the right end of its heading row. */
+body.gn-aligned.page-id-2307 .news-latest-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+/* Shell header and drawer buttons: gn-system.css resets buttons only inside a
+   .gn wrapper, which these pages do not have, so the drawer's Modules,
+   Integrations, Resources and Knowledge Centre buttons showed browser-default
+   grey boxes. Zero specificity keeps every component style in charge. */
+:where(body.gn-aligned.gn-shell) :where(.gn-header, .gn-drawer) button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+/* Shell header on phones: logo, trial button and menu button need 405px, so
+   below 420px the menu button was pushed past the screen edge. Like the
+   reference pages, phones show the logo and menu button; the trial button is
+   the first action inside the menu. */
+@media (max-width: 419px) {
+  body.gn-aligned.gn-shell .gn-header-actions .gn-btn--sm {
+    display: none;
+  }
+}
+
+/* Paid landing page: the carousel dots are 8px; give each a 32px-tall tap area
+   without changing how it looks. */
+body.gn-aligned.postid-2374 .gpw-dot {
+  position: relative;
+}
+
+body.gn-aligned.postid-2374 .gpw-dot::after {
+  content: '';
+  position: absolute;
+  inset: 50% auto auto 50%;
+  width: 16px; /* dot spacing is 16px, so neighbours do not overlap */
+  height: 32px;
+  transform: translate(-50%, -50%);
+}

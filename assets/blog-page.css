@@ -1,0 +1,213 @@
+/* Blog archive (body.blog) only. Matches the four reference pages:
+   Instrument Sans, ink #0a1b30, body #4a5b70, teal #2d7261,
+   16px cards, balanced grid. Titles, images, dates, and URLs are unchanged. */
+
+body.gn-aligned.blog > .container.top-space.bottom-space {
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-top: 56px;
+  padding-bottom: 80px;
+  padding-left: clamp(16px, 4vw, 48px);
+  padding-right: clamp(16px, 4vw, 48px);
+}
+
+/* ---------- Hero ---------- */
+body.gn-aligned.blog .listing-page-title {
+  color: #0a1b30 !important;
+  font-size: clamp(2rem, 3.2vw + 1rem, 3.25rem) !important;
+  font-weight: 700 !important;
+  line-height: 1.15 !important;
+  letter-spacing: -0.02em !important;
+  padding-bottom: 12px !important;
+  text-align: center;
+  text-wrap: balance;
+}
+
+body.gn-aligned.blog .listing-page-title span {
+  color: #2d7261 !important;
+}
+
+body.gn-aligned.blog .paragraph-text {
+  color: #4a5b70 !important;
+  font-size: 18px !important;
+  font-weight: 400 !important;
+  line-height: 1.55 !important;
+  max-width: 36rem;
+  margin-inline: auto;
+  text-align: center;
+}
+
+/* ---------- Grid ---------- */
+body.gn-aligned.blog .row.top-space {
+  margin-top: 48px !important;
+  --bs-gutter-x: 24px;
+  --bs-gutter-y: 24px;
+}
+
+body.gn-aligned.blog .row.top-space > [class*="col-"] {
+  display: flex;
+  margin-bottom: 0 !important;
+}
+
+/* ---------- Cards (override legacy inset ring from inline theme CSS) ---------- */
+body.gn-aligned.blog .blog-listing.card {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 16px !important;
+  background: #fff;
+  box-shadow: 0 4px 16px rgba(10, 27, 48, 0.04) !important;
+  overflow: hidden;
+  transition:
+    transform 160ms cubic-bezier(0.2, 0, 0, 1),
+    box-shadow 160ms cubic-bezier(0.2, 0, 0, 1),
+    border-color 160ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+body.gn-aligned.blog .blog-listing.card:hover {
+  transform: translateY(-2px);
+  border-color: #dbe4ef !important;
+  box-shadow: 0 12px 28px rgba(10, 27, 48, 0.08) !important;
+}
+
+body.gn-aligned.blog .card.blog-listing > a {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  height: 100%;
+  color: inherit;
+  text-decoration: none;
+}
+
+body.gn-aligned.blog .card.blog-listing > a:focus-visible {
+  outline: 2px solid #2d7261;
+  outline-offset: 3px;
+  border-radius: 14px;
+}
+
+body.gn-aligned.blog .blog-listing .card-img-top {
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  background: #f6f8fb;
+  border-radius: 0;
+  flex-shrink: 0;
+}
+
+body.gn-aligned.blog .blog-listing .card-img-top img,
+body.gn-aligned.blog .blog-listing .card-img-top img.lazyload,
+body.gn-aligned.blog .blog-listing .card-img-top img.lazyloading,
+body.gn-aligned.blog .blog-listing .card-img-top img.lazyloaded {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 0 !important;
+  padding: 0 !important;
+  aspect-ratio: auto !important;
+}
+
+body.gn-aligned.blog .blog-listing .card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 22px 22px 20px !important;
+  border-top: 0;
+}
+
+body.gn-aligned.blog .blog-listing-title {
+  color: #0a1b30 !important;
+  font-size: 17px !important;
+  font-weight: 600 !important;
+  line-height: 1.45 !important;
+  letter-spacing: -0.02em !important;
+  padding-bottom: 16px !important;
+  flex: 1;
+  text-wrap: pretty;
+}
+
+body.gn-aligned.blog .blog-listing:hover .blog-listing-title {
+  color: #2d7261 !important;
+}
+
+body.gn-aligned.blog .post-date {
+  color: #6b7f94 !important;
+  font-size: 14px !important;
+  font-weight: 400 !important;
+  line-height: 1.4 !important;
+}
+
+body.gn-aligned.blog .post-date svg path {
+  fill: #94a3b8;
+}
+
+body.gn-aligned.blog .bottom-arrow-box {
+  margin-top: auto;
+  gap: 12px;
+  width: 100%;
+}
+
+body.gn-aligned.blog .bottom-arrow-box > span {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  background: #f6f8fb;
+  transition: background-color 160ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+body.gn-aligned.blog .bottom-arrow-box span svg path {
+  fill: #6b7f94;
+  transition: fill 160ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+body.gn-aligned.blog .blog-listing:hover .bottom-arrow-box > span {
+  background: rgba(45, 114, 97, 0.1);
+}
+
+body.gn-aligned.blog .blog-listing:hover .bottom-arrow-box span svg path {
+  fill: #2d7261;
+}
+
+@media (max-width: 781px) {
+  body.gn-aligned.blog > .container.top-space.bottom-space {
+    padding-top: 32px;
+    padding-bottom: 56px;
+  }
+
+  body.gn-aligned.blog .row.top-space {
+    margin-top: 32px !important;
+    --bs-gutter-y: 18px;
+  }
+
+  body.gn-aligned.blog .listing-page-title {
+    font-size: clamp(1.75rem, 6vw, 2.25rem) !important;
+    line-height: 1.2 !important;
+  }
+
+  body.gn-aligned.blog .paragraph-text {
+    font-size: 16px !important;
+    line-height: 1.5 !important;
+  }
+
+  body.gn-aligned.blog .blog-listing .card-body {
+    padding: 18px 18px 16px !important;
+  }
+
+  body.gn-aligned.blog .blog-listing.card:hover {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.gn-aligned.blog .blog-listing.card,
+  body.gn-aligned.blog .bottom-arrow-box > span,
+  body.gn-aligned.blog .bottom-arrow-box span svg path {
+    transition: none;
+  }
+}

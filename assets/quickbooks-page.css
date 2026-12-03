@@ -1,0 +1,308 @@
+/* QuickBooks integration page only (body.postid-648).
+   Matches the reference pages: Instrument Sans, ink #0a1b30,
+   body #4a5b70, teal #2d7261, 16px cards, pill buttons, #f6f8fb bands.
+   Loaded only from integrations/quickbooks/index.html. */
+
+body.postid-648 main .hero-title {
+  display: block;
+  margin: 0 0 12px;
+}
+
+body.postid-648 main h2.hero-description {
+  margin: 0 0 14px;
+  padding: 0;
+  max-width: 38rem;
+  color: #3d5166;
+  font-size: clamp(1.125rem, 1rem + 0.4vw, 1.35rem);
+  font-weight: 500;
+  line-height: 1.45;
+  letter-spacing: -0.015em;
+}
+
+body.postid-648 main .hero-lead {
+  max-width: 38rem;
+  margin: 0 0 28px;
+  color: #4a5b70;
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+
+body.postid-648 main .qb-logo-row {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin: 0 0 28px;
+}
+
+body.postid-648 main .qb-logo-row figure {
+  margin: 0;
+}
+
+body.postid-648 main .qb-logo-row img {
+  display: block;
+  width: auto;
+  max-width: 148px;
+  height: auto;
+  max-height: 40px;
+  object-fit: contain;
+}
+
+body.postid-648 main .qb-logo-row .qb-partner-logo img,
+body.postid-648 main .qb-logo-row img.wp-image-3895 {
+  max-width: 168px;
+  max-height: 52px;
+}
+
+body.postid-648 main .hero-content .wp-block-buttons,
+body.postid-648 main .qb-section-cta .wp-block-buttons {
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+body.postid-648 main .hero-content .small-no-credit-card-text,
+body.postid-648 main .qb-platform .small-no-credit-card-text {
+  width: auto;
+  margin: 12px 0 0;
+  text-align: left;
+}
+
+body.postid-648 main .qb-benefits .small-no-credit-card-text {
+  width: auto;
+  margin: 12px auto 0;
+  text-align: center;
+}
+
+body.postid-648 main .qb-section-cta {
+  margin-top: 36px;
+  text-align: center;
+}
+
+body.postid-648 main .qb-cards {
+  align-items: stretch !important;
+  gap: 20px;
+}
+
+body.postid-648 main .qb-card-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+body.postid-648 main .feature-card .feature-card-title {
+  margin: 0 0 8px;
+  color: #0a1b30;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: -0.015em;
+}
+
+body.postid-648 main .feature-card .feature-card-text {
+  color: #4a5b70;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+
+body.postid-648 main .feature-card .feature-card-text + .feature-card-text {
+  margin-top: 12px;
+}
+
+body.postid-648 main .feature-card .wp-block-paragraph:empty {
+  display: none;
+}
+
+body.postid-648 main .qb-platform .section-text {
+  max-width: 36rem;
+  padding-bottom: 8px;
+}
+
+body.postid-648 main .qb-benefits .p-tag {
+  max-width: 720px;
+  margin-inline: auto;
+}
+
+body.postid-648 main .border-box img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+body.postid-648 main a {
+  color: #2d7261;
+}
+
+body.postid-648 main a:hover {
+  color: #1d5449;
+}
+
+body.postid-648 main .wp-block-button__link {
+  border: 1px solid #2d7261;
+  border-radius: 100px;
+  background: #2d7261;
+  color: #fff;
+  font-weight: 600;
+}
+
+body.postid-648 main .wp-block-button__link:hover {
+  border-color: #1d5449;
+  background: #1d5449;
+  color: #fff;
+}
+
+body.postid-648 main .border-btn .wp-block-button__link {
+  border: 1px solid #2d7261;
+  background: transparent;
+  color: #2d7261;
+}
+
+body.postid-648 main .border-btn .wp-block-button__link:hover {
+  border-color: #1d5449;
+  background: rgba(45, 114, 97, 0.08);
+  color: #1d5449;
+}
+
+body.postid-648 main .betterdocs-faq-title-tag {
+  margin: 0 0 16px;
+  color: #6d7b8c !important;
+  font-size: 0.8125rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.01em !important;
+}
+
+body.postid-648 main .betterdocs-faq-section-title {
+  margin: 0;
+  padding: 0;
+  font-size: 0;
+  line-height: 0;
+}
+
+body.postid-648 main .betterdocs-faq-wrapper {
+  max-width: 860px;
+  margin: 0 auto !important;
+}
+
+body.postid-648
+  main
+  .betterdocs-faq-xid1acc.betterdocs-faq-wrapper.betterdocs-shortcode
+  .betterdocs-faq-inner-wrapper
+  .betterdocs-faq-list
+  > li
+  .betterdocs-faq-group {
+  background: #fff !important;
+}
+
+body.postid-648 main .container > .h2-title + .betterdocs-faq-wrapper {
+  margin-top: 8px !important;
+}
+
+body.postid-648 main .betterdocs-faq-group {
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 16px !important;
+  background: #fff !important;
+  box-shadow: 0 4px 16px rgba(10, 27, 48, 0.04);
+  overflow: hidden;
+}
+
+body.postid-648 main .betterdocs-faq-group.active {
+  border-color: #c5ddd6 !important;
+}
+
+body.postid-648 main .betterdocs-faq-post {
+  padding: 18px 52px 18px 22px !important;
+}
+
+body.postid-648 main .betterdocs-faq-post-name {
+  margin: 0;
+  color: #0a1b30 !important;
+  font-family: "Instrument Sans", ui-sans-serif, system-ui, sans-serif !important;
+  font-size: 1.0625rem !important;
+  font-weight: 600 !important;
+  line-height: 1.4 !important;
+}
+
+body.postid-648 main .betterdocs-faq-post svg g,
+body.postid-648 main .betterdocs-faq-post svg path,
+body.postid-648 main .betterdocs-faq-post svg circle {
+  stroke: #2d7261;
+}
+
+body.postid-648 main .betterdocs-faq-main-content {
+  padding: 0 22px 18px;
+}
+
+body.postid-648 main .betterdocs-faq-main-content :is(p, li, span, a) {
+  font-family: "Instrument Sans", ui-sans-serif, system-ui, sans-serif !important;
+  font-size: 0.96875rem !important;
+  line-height: 1.65 !important;
+}
+
+body.postid-648 main .betterdocs-faq-main-content :is(p, li, span) {
+  color: #4a5b70 !important;
+  background: transparent !important;
+}
+
+body.postid-648 main .betterdocs-faq-main-content ol {
+  margin: 8px 0 16px;
+  padding-left: 1.25rem;
+}
+
+body.postid-648 main .betterdocs-faq-main-content ol > li {
+  margin: 0 0 8px !important;
+  padding-left: 0.35rem;
+  list-style: decimal;
+}
+
+@media (min-width: 782px) and (max-width: 980px) {
+  body.postid-648 main .qb-cards--three {
+    flex-wrap: wrap !important;
+  }
+
+  body.postid-648 main .qb-cards--three > .feature-card {
+    flex-basis: calc(50% - 10px) !important;
+  }
+}
+
+@media (max-width: 781px) {
+  body.postid-648 main .hero-content .wp-block-buttons,
+  body.postid-648 main .qb-platform .wp-block-buttons,
+  body.postid-648 main .qb-section-cta .wp-block-buttons {
+    justify-content: center;
+  }
+
+  body.postid-648 main .hero-content .small-no-credit-card-text,
+  body.postid-648 main .qb-platform .small-no-credit-card-text,
+  body.postid-648 main .qb-benefits .small-no-credit-card-text {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+  }
+
+  body.postid-648 main .hero-content .border-box {
+    margin-top: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  body.postid-648 main .qb-logo-row {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  body.postid-648 main .qb-logo-row img {
+    max-width: 120px;
+  }
+
+  body.postid-648 main .hero-content .wp-block-button {
+    width: 100%;
+  }
+
+  body.postid-648 main .hero-content .wp-block-button__link {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.postid-648 main .feature-card {
+    transition: none;
+  }
+}

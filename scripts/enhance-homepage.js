@@ -446,8 +446,8 @@ function patch() {
   /* Page extensions JS */
   if (!html.includes('page-extensions.js')) {
     html = html.replace(
-      '<script src="/review/review.js" defer></script>',
-      '<script src="/assets/page-extensions.js" defer></script>\n<script src="/review/review.js" defer></script>'
+      /<\/body>/i,
+      '<script src="/assets/page-extensions.js" defer></script>\n</body>'
     );
   }
 

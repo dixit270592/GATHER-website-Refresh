@@ -1,17 +1,5 @@
 {
-  "sessions": [
-    {
-      "id": "bd2e21b5-a190-4971-aa96-c46ed9597b06",
-      "title": "E2E Review",
-      "token": "ade20793493210f2321bfbf8cc64278a",
-      "pagePath": "/",
-      "createdAt": "2026-05-21T13:55:25.925Z",
-      "updatedAt": "2026-07-22T10:36:15.484Z",
-      "ownerUserId": "user-mrqqbkhv-94nqr5",
-      "commentCount": 0,
-      "openCount": 0
-    }
-  ],
+  "sessions": [],
   "comments": [],
   "replies": [],
   "auditLog": []

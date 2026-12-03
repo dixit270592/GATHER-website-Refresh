@@ -37,7 +37,7 @@ const footer = absolutize(sliceBetween(home, '<footer class="gn-footer">', '<scr
 
 const ONEST = 'https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&display=swap';
 const CSS = [
-  '<link rel="stylesheet" href="/assets/gn-system.css?v=20261125e"/>',
+  '<link rel="stylesheet" href="/assets/gn-system.css?v=20261203a"/>',
   '<link rel="stylesheet" href="/assets/gn-templates.css?v=20261125e"/>'
 ].join('\n');
 

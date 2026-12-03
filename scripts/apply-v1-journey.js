@@ -582,8 +582,8 @@ function patchHtml() {
   // Remove page-extensions link to pillars CSS if separate - keep page-extensions.js
   if (!html.includes('page-extensions.js')) {
     html = html.replace(
-      '<script src="/review/review.js" defer></script>',
-      '<script src="/assets/page-extensions.js" defer></script>\n<script src="/review/review.js" defer></script>'
+      /<\/body>/i,
+      '<script src="/assets/page-extensions.js" defer></script>\n</body>'
     );
   }
 

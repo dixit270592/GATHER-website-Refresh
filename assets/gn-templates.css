@@ -3,23 +3,23 @@
 body.gn-shell {
   font-family: "Onest", ui-sans-serif, system-ui, sans-serif;
 }
-body.gn-shell:not(.kc-page) {
+body.gn-shell {
   padding-top: var(--gn-header-h, 72px);
 }
-html.has-ann body.gn-shell:not(.kc-page) {
+html.has-ann body.gn-shell {
   padding-top: calc(var(--gn-header-h, 72px) + var(--ann-h, 40px));
 }
-body.gn-shell.review-mode:not(.kc-page) {
+body.gn-shell.review-mode {
   padding-top: calc(52px + var(--gn-header-h, 72px));
 }
-html.has-ann body.gn-shell.review-mode:not(.kc-page) {
+html.has-ann body.gn-shell.review-mode {
   padding-top: calc(52px + var(--gn-header-h, 72px) + var(--ann-h, 40px));
 }
 @media (max-width: 640px) {
-  body.gn-shell.review-mode:not(.kc-page) {
+  body.gn-shell.review-mode {
     padding-top: calc(48px + var(--gn-header-h, 64px));
   }
-  html.has-ann body.gn-shell.review-mode:not(.kc-page) {
+  html.has-ann body.gn-shell.review-mode {
     padding-top: calc(48px + var(--gn-header-h, 64px) + var(--ann-h, 40px));
   }
 }

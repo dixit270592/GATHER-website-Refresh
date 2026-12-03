@@ -54,6 +54,11 @@
       "permanent": false
     },
     {
+      "source": "/group-financial-control",
+      "destination": "/intercompany-control",
+      "permanent": true
+    },
+    {
       "source": "/assets/images/complex-consolidations-homepage-visual.png",
       "destination": "/assets/images/complex-consolidations-homepage-visual.gif",
       "permanent": false

@@ -643,7 +643,7 @@
   var toggle = header.querySelector('.gn-menu-toggle');
   var drawer = toggle ? document.getElementById(toggle.getAttribute('aria-controls')) : null;
   if (!toggle || !drawer) return;
-  var desktopMq = window.matchMedia('(min-width: 1081px)');
+  var desktopMq = window.matchMedia('(min-width: 1200px)');
 
   function focusables() {
     return [toggle].concat(Array.prototype.slice.call(

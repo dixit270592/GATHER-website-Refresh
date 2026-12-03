@@ -248,7 +248,7 @@ ${image ? `<meta property="og:image" content="${esc(image)}"/>` : ''}
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="/assets/page-extensions.css?v=20261125b"/>
-<link rel="stylesheet" href="/assets/public-pages.css?v=20261125b"/>
+<link rel="stylesheet" href="/assets/public-pages.css?v=20261203a"/>
 <script type="application/ld+json">${JSON.stringify(schema)}</script>
 </head>
 <body class="public-page">

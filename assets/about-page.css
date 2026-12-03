@@ -1,0 +1,251 @@
+/* About (page-id-602) only. Values measured on the locked reference pages:
+   hero title clamp(32px, 4vw, 45px)/700, hero body 18px/1.55 #4a5b70,
+   section body 15.5px/1.6, band #f6f8fb, media card 16px / #e2e8f0,
+   closing band #0a1b30. Copy, images, and links are unchanged. */
+
+body.gn-aligned.page-id-602 main .content > .wp-block-columns {
+  margin: 0;
+}
+
+/* ---------- Intro: title and founder note beside the platform diagram ---------- */
+body.gn-aligned.page-id-602 main .content > .wp-block-columns:first-child > .wp-block-column.container {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  column-gap: 64px;
+  row-gap: 16px;
+  align-items: center;
+  padding-top: 72px;
+  padding-bottom: 72px;
+}
+
+body.gn-aligned.page-id-602 main .content > .wp-block-columns:first-child h1.page-title-text {
+  grid-column: 1;
+  grid-row: 1;
+  margin: 0;
+  padding: 0;
+  color: #0a1b30;
+  font-size: clamp(32px, 4vw, 45px);
+  font-weight: 700;
+  line-height: 1.19;
+  letter-spacing: -0.02em;
+  text-align: left;
+}
+
+body.gn-aligned.page-id-602 main .content > .wp-block-columns:first-child > .wp-block-column.container > p {
+  grid-column: 1;
+  grid-row: 2;
+  max-width: 38rem;
+  margin: 0;
+  color: #4a5b70;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.55;
+  text-align: left;
+}
+
+body.gn-aligned.page-id-602 main .content > .wp-block-columns:first-child > .wp-block-column.container > p strong {
+  color: #0a1b30;
+}
+
+body.gn-aligned.page-id-602 main .pt-images {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  min-width: 0;
+  margin: 0;
+  align-self: center;
+}
+
+body.gn-aligned.page-id-602 main .pt-images figure {
+  margin: 0;
+  padding: 12px;
+  border-radius: 24px;
+  background: #f6f8fb;
+}
+
+/* ---------- Platform section: reference band, checklist, media card ---------- */
+body.gn-aligned.page-id-602 main .content > .wp-block-columns:nth-child(2) {
+  background: #f6f8fb;
+}
+
+body.gn-aligned.page-id-602 main .content > .wp-block-columns:nth-child(2) > .wp-block-column.container {
+  padding-top: 70px;
+  padding-bottom: 70px;
+}
+
+body.gn-aligned.page-id-602 main .content > .wp-block-columns:nth-child(2) > .wp-block-column > .wp-block-columns {
+  align-items: center;
+  gap: 48px 64px;
+}
+
+body.gn-aligned.page-id-602 main .content > .wp-block-columns:nth-child(2) p {
+  margin: 0 0 16px;
+  color: #4a5b70;
+  font-size: 15.5px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+body.gn-aligned.page-id-602 main .content > .wp-block-columns:nth-child(2) p:last-child {
+  margin-bottom: 0;
+}
+
+body.gn-aligned.page-id-602 main .content > .wp-block-columns:nth-child(2) p strong {
+  color: #0a1b30;
+  font-weight: 600;
+}
+
+body.gn-aligned.page-id-602 main .ul-arrow-box {
+  list-style: none;
+  margin: 4px 0 20px;
+  padding: 0;
+}
+
+body.gn-aligned.page-id-602 main .ul-arrow-box > li {
+  margin: 0 0 12px;
+  padding-bottom: 0;
+  color: #0a1b30;
+  font-size: 15.5px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+body.gn-aligned.page-id-602 main .ul-arrow-box > li:last-child {
+  margin-bottom: 0;
+}
+
+body.gn-aligned.page-id-602 main .ul-arrow-box > li strong {
+  color: #0a1b30;
+  font-weight: 600;
+}
+
+/* ---------- Both diagrams use the reference media card ---------- */
+body.gn-aligned.page-id-602 main .wp-block-image,
+body.gn-aligned.page-id-602 main .wp-block-image figure,
+body.gn-aligned.page-id-602 main .wp-block-image img {
+  max-width: 100%;
+}
+
+body.gn-aligned.page-id-602 main .wp-block-image figure.aligncenter {
+  display: block;
+  width: 100%;
+  margin: 0;
+}
+
+body.gn-aligned.page-id-602 main .wp-block-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 12px 28px rgba(10, 27, 48, 0.08);
+}
+
+/* ---------- Closing band: same navy, type, and pill as the reference CTA ---------- */
+body.gn-aligned.page-id-602 main .call-to-action {
+  background: #0a1b30;
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+body.gn-aligned.page-id-602 main .call-to-action h2.wp-block-heading {
+  margin: 0;
+  padding: 0 0 12px;
+  color: #fff;
+  font-size: clamp(34px, 3vw, 52px);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.022em;
+  text-align: center;
+}
+
+body.gn-aligned.page-id-602 main .call-to-action p.has-text-align-center:not(.small-no-credit-card-text) {
+  max-width: 36rem;
+  margin: 0 auto;
+  padding: 0;
+  color: #c5d1e0;
+  font-size: 18px;
+  line-height: 1.55;
+}
+
+body.gn-aligned.page-id-602 main .call-to-action .wp-block-buttons {
+  margin-top: 28px;
+}
+
+body.gn-aligned.page-id-602 main .call-to-action .wp-block-button__link {
+  width: auto;
+  min-height: 48px;
+  margin: 0;
+  padding: 0 40px 0 22px !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #2d7261;
+  border-radius: 100px;
+  background: #2d7261;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+}
+
+body.gn-aligned.page-id-602 main .call-to-action .wp-block-button__link:hover {
+  border-color: #1d5449;
+  background: #1d5449;
+  color: #fff;
+}
+
+body.gn-aligned.page-id-602 main .call-to-action .small-no-credit-card-text {
+  width: auto;
+  max-width: none;
+  margin: 14px auto 0;
+  padding: 0;
+  color: #8fa0b8 !important;
+  font-size: 13.5px !important;
+  line-height: 1.4;
+}
+
+@media (max-width: 991px) {
+  body.gn-aligned.page-id-602 main .content > .wp-block-columns:first-child > .wp-block-column.container {
+    grid-template-columns: minmax(0, 1fr);
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+
+  body.gn-aligned.page-id-602 main .content > .wp-block-columns:first-child h1.page-title-text,
+  body.gn-aligned.page-id-602 main .content > .wp-block-columns:first-child > .wp-block-column.container > p,
+  body.gn-aligned.page-id-602 main .pt-images {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  body.gn-aligned.page-id-602 main .content > .wp-block-columns:first-child > .wp-block-column.container > p {
+    max-width: 40rem;
+  }
+
+  body.gn-aligned.page-id-602 main .content > .wp-block-columns:nth-child(2) > .wp-block-column.container {
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+
+  body.gn-aligned.page-id-602 main .content > .wp-block-columns:nth-child(2) > .wp-block-column > .wp-block-columns {
+    gap: 32px;
+  }
+}
+
+@media (max-width: 781px) {
+  body.gn-aligned.page-id-602 main .call-to-action {
+    padding-top: 56px;
+    padding-bottom: 56px;
+  }
+
+  body.gn-aligned.page-id-602 main .call-to-action h2.wp-block-heading {
+    font-size: clamp(28px, 8vw, 40px);
+  }
+
+  body.gn-aligned.page-id-602 main .call-to-action .wp-block-button,
+  body.gn-aligned.page-id-602 main .call-to-action .wp-block-button__link {
+    max-width: 100%;
+  }
+}

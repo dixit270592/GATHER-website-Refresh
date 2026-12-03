@@ -3,6 +3,7 @@
 body.public-page {
   font-size: 16px;
   background: var(--paper);
+  padding-top: 72px;
 }
 
 .skip-link {
@@ -17,7 +18,16 @@ body.public-page {
 }
 .skip-link:focus { top: 16px; }
 
-body.public-page #nav { position: sticky; top: 0; }
+body.public-page #nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 200;
+}
+html.has-ann body.public-page {
+  padding-top: calc(72px + var(--ann-h, 40px));
+}
 
 .crumbs {
   display: flex;

@@ -1,0 +1,721 @@
+/* Pricing page only (page-id-604).
+   Visual language measured on the reference pages:
+   Instrument Sans, ink #0a1b30, body #4a5b70, teal #2d7261,
+   band #f6f8fb, line #e2e8f0, 16px cards, pill buttons.
+   Copy, prices, links, and the currency switch are unchanged. */
+
+body.gn-aligned.page-id-604 {
+  background: #fff;
+}
+
+body.gn-aligned.page-id-604 main .content.mb-4 {
+  margin-bottom: 0 !important;
+}
+
+body.gn-aligned.page-id-604 main .main-hero-section-box {
+  margin: 28px 15px 0 !important;
+}
+
+body.gn-aligned.page-id-604 main .banner-color-box {
+  border: 1px solid #e2e8f0;
+  border-radius: 24px;
+  background: #f6f8fb;
+  padding: clamp(36px, 5vw, 56px) 24px;
+}
+
+body.gn-aligned.page-id-604 main .page-title-text {
+  margin: 0;
+  color: #0a1b30;
+  font-size: clamp(2rem, 1.35rem + 2.2vw, 2.8125rem);
+  font-weight: 700;
+  line-height: 1.19;
+  letter-spacing: -0.02em;
+}
+
+body.gn-aligned.page-id-604 main .banner-color-box .breadcrumb {
+  margin-top: 14px;
+  margin-bottom: 0;
+}
+
+/* Intro */
+body.gn-aligned.page-id-604 main .wp-block-column.pricing-table.top-space {
+  padding-top: clamp(48px, 6vw, 72px);
+}
+
+body.gn-aligned.page-id-604 main .wp-block-column.pricing-table.bottom-space {
+  padding-bottom: clamp(40px, 5vw, 64px);
+}
+
+body.gn-aligned.page-id-604 main .wp-block-column.pricing-table > .h2-title {
+  max-width: 920px;
+  padding-bottom: 16px;
+  color: #0a1b30;
+  font-size: clamp(1.75rem, 1.2rem + 1.6vw, 2.5rem);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.022em;
+  text-wrap: balance;
+}
+
+body.gn-aligned.page-id-604 main .wp-block-column.pricing-table > p.wp-block-paragraph:not(.tag-text):not(.color-box) {
+  max-width: 720px;
+  margin: 0 0 8px;
+  color: #4a5b70;
+  font-size: 1.0625rem;
+  font-weight: 400;
+  line-height: 1.65;
+}
+
+/* The orange gradient pill is off the reference palette.
+   Same sentence, shown as a quiet band. */
+body.gn-aligned.page-id-604 main .color-box {
+  display: block;
+  max-width: 720px;
+  margin: 18px 0 4px;
+  padding: 14px 18px;
+  border: 1px solid #d5e4e0;
+  border-radius: 12px;
+  background: #f3f8f6;
+  color: #0a1b30;
+  font-size: 0.96875rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+body.gn-aligned.page-id-604 main .currency-selector {
+  gap: 12px;
+  margin: 28px 0 20px;
+}
+
+body.gn-aligned.page-id-604 main .currency-selector label {
+  color: #4a5b70;
+  font-size: 0.9375rem;
+  font-weight: 500;
+}
+
+body.gn-aligned.page-id-604 main #currency {
+  min-height: 48px;
+  width: 124px;
+  padding: 0 36px 0 14px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  background-color: #fff;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8' fill='none'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' stroke='%234a5b70' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-position: right 12px center;
+  background-size: 12px 8px;
+  background-repeat: no-repeat;
+  color: #0a1b30;
+  font-family: inherit;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 160ms cubic-bezier(0.2, 0, 0, 1), box-shadow 160ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+body.gn-aligned.page-id-604 main #currency:hover {
+  border-color: #c5d4ce;
+}
+
+body.gn-aligned.page-id-604 main #currency:focus {
+  border-color: #2d7261;
+  box-shadow: 0 0 0 3px rgba(45, 114, 97, 0.16);
+  outline: none;
+}
+
+body.gn-aligned.page-id-604 main .wp-block-column.pricing-table > .tag-text {
+  margin-bottom: 12px;
+}
+
+/* Desktop: full-width intro, then currency + matrix share the same container width */
+@media (min-width: 992px) {
+  body.gn-aligned.page-id-604 main .wp-block-column.pricing-table.container {
+    display: block;
+    width: 100%;
+    max-width: 1140px;
+    margin-inline: auto;
+  }
+
+  body.gn-aligned.page-id-604 main .wp-block-column.pricing-table > .h2-title,
+  body.gn-aligned.page-id-604 main .wp-block-column.pricing-table > p.wp-block-paragraph:not(.tag-text):not(.color-box),
+  body.gn-aligned.page-id-604 main .color-box {
+    max-width: 52rem;
+  }
+
+  body.gn-aligned.page-id-604 main .currency-selector {
+    justify-content: flex-end;
+    margin-top: 28px;
+    margin-bottom: 18px;
+  }
+
+  body.gn-aligned.page-id-604 main .wp-block-column.pricing-table > .pricing-table {
+    margin-top: 0;
+  }
+}
+
+/* Comparison matrix. The column scrolls inside the card when the
+   viewport is narrower than the five columns, so the page itself
+   does not slide sideways and every tier label stays visible. */
+body.gn-aligned.page-id-604 main .wp-block-column.pricing-table {
+  min-width: 0;
+  max-width: 100%;
+  /* The theme sets overflow-y: hidden on every .pricing-table below 992px,
+     which also clips this column sideways. Only the matrix itself scrolls. */
+  overflow: visible;
+}
+
+body.gn-aligned.page-id-604 main .wp-block-column.pricing-table > .pricing-table {
+  position: relative;
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 4px 16px rgba(10, 27, 48, 0.04);
+  -webkit-overflow-scrolling: touch;
+}
+
+@media (max-width: 991.98px) {
+  body.gn-aligned.page-id-604 main .wp-block-column.pricing-table > .pricing-table::after {
+    content: "";
+    position: sticky;
+    right: 0;
+    top: 0;
+    float: right;
+    width: 28px;
+    height: 100%;
+    margin-left: -28px;
+    pointer-events: none;
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0), #fff 75%);
+  }
+}
+
+body.gn-aligned.page-id-604 main .pricing-container {
+  box-sizing: border-box;
+  width: max-content;
+  min-width: 100%;
+  border: 0;
+}
+
+body.gn-aligned.page-id-604 main .pricing-container .header,
+body.gn-aligned.page-id-604 main .pricing-container .sub-header,
+body.gn-aligned.page-id-604 main .pricing-container .table-row {
+  align-items: stretch;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+body.gn-aligned.page-id-604 main .pricing-container .header-item,
+body.gn-aligned.page-id-604 main .pricing-container .sub-header-item,
+body.gn-aligned.page-id-604 main .pricing-container .pricing-text,
+body.gn-aligned.page-id-604 main .pricing-container .feature {
+  box-sizing: border-box;
+  border-color: #e2e8f0;
+  background: #fff;
+}
+
+body.gn-aligned.page-id-604 main .pricing-container .header .header-item:not(.pricing-header-item),
+body.gn-aligned.page-id-604 main .pricing-container .sub-header .sub-header-item:not(.pricing-header-item),
+body.gn-aligned.page-id-604 main .pricing-container .pricing-text {
+  border-left-color: #e2e8f0;
+  border-top-color: #e2e8f0;
+  border-bottom-color: #e2e8f0;
+}
+
+body.gn-aligned.page-id-604 main .pricing-container .header .header-item span svg circle,
+body.gn-aligned.page-id-604 main .pricing-container .header .header-item span svg path {
+  stroke: #2d7261;
+}
+
+body.gn-aligned.page-id-604 main .pricing-container .header .header-item,
+body.gn-aligned.page-id-604 main .pricing-container .sub-header .sub-header-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 18px 12px 16px;
+  background: #f6f8fb;
+}
+
+body.gn-aligned.page-id-604 main .pricing-container .header .header-item.pricing-header-item,
+body.gn-aligned.page-id-604 main .pricing-container .sub-header .sub-header-item.pricing-header-item {
+  background: #fff;
+}
+
+body.gn-aligned.page-id-604 main .pricing-container .header .header-item span {
+  margin-bottom: 8px;
+  padding: 6px 12px;
+  border: 1px solid rgba(45, 114, 97, 0.25);
+  border-radius: 100px;
+  background: rgba(45, 114, 97, 0.1);
+  color: #1d5449;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+body.gn-aligned.page-id-604 main .pricing-container .header .header-item span svg {
+  margin-right: 6px;
+}
+
+body.gn-aligned.page-id-604 main .pricing-container .header-item p,
+body.gn-aligned.page-id-604 main .pricing-container .header-item p strong {
+  margin: 0;
+  padding: 0;
+  color: #0a1b30;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: 0.04em;
+  text-wrap: balance;
+  hyphens: auto;
+}
+
+body.gn-aligned.page-id-604 main .pricing-container .sub-header-item span {
+  color: #0a1b30;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+body.gn-aligned.page-id-604 main .pricing-container .sub-header-item p {
+  margin: 4px 0 0;
+  color: #4a5b70;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+body.gn-aligned.page-id-604 main .pricing-container .feature {
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  text-align: left;
+  padding: 22px 20px;
+}
+
+body.gn-aligned.page-id-604 main .pricing-container .table-row + .table-row .feature,
+body.gn-aligned.page-id-604 main .pricing-container .table-row + .table-row .pricing-text {
+  border-top: 2px solid #e8edf3;
+}
+
+body.gn-aligned.page-id-604 main .pricing-container .group-financial-text {
+  margin: 0;
+  color: #0a1b30;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+}
+
+/* Below 992px the theme hides every break in .pricing-table, which
+   joins "Reporting &" to "Group Financial Planning". Keep this break. */
+body.gn-aligned.page-id-604 main .pricing-container .group-financial-text br {
+  display: block;
+}
+
+body.gn-aligned.page-id-604 main .pricing-container .info-ul {
+  margin: 14px 0 0;
+  padding: 0;
+}
+
+body.gn-aligned.page-id-604 main .pricing-container .info-ul li {
+  align-items: flex-start;
+  margin-bottom: 8px;
+  color: #4a5b70;
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.45;
+}
+
+body.gn-aligned.page-id-604 main .pricing-container .info-ul li:last-child {
+  margin-bottom: 0;
+}
+
+body.gn-aligned.page-id-604 main .pricing-container .info-ul li svg {
+  top: 3px;
+  margin-right: 8px;
+}
+
+body.gn-aligned.page-id-604 main .pricing-container .info-ul li svg path {
+  fill: #2d7261;
+}
+
+body.gn-aligned.page-id-604 main .pricing-container .pricing-text {
+  padding: 16px 10px;
+}
+
+body.gn-aligned.page-id-604 main .pricing-container .pricing-text,
+body.gn-aligned.page-id-604 main .pricing-container .pricing-text span {
+  color: #0a1b30;
+  font-size: clamp(1.25rem, 1rem + 0.6vw, 1.625rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.022em;
+  font-variant-numeric: tabular-nums;
+}
+
+body.gn-aligned.page-id-604 main .pricing-container .right-border {
+  background: rgba(45, 114, 97, 0.05);
+}
+
+body.gn-aligned.page-id-604 main .pricing-container .conract-small-text {
+  max-width: 140px;
+  margin: 0 auto;
+  padding-top: 0;
+  color: #0a1b30;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+body.gn-aligned.page-id-604 main .send-request-btn {
+  gap: 8px;
+  min-height: 40px;
+  margin: 12px auto 0;
+  padding: 8px 16px;
+  border: 1px solid #2d7261;
+  border-radius: 100px;
+  background: #2d7261;
+  color: #fff;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: background-color 160ms cubic-bezier(0.2, 0, 0, 1), border-color 160ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+body.gn-aligned.page-id-604 main .send-request-btn svg path {
+  fill: #fff;
+}
+
+body.gn-aligned.page-id-604 main .send-request-btn:hover {
+  border-color: #1d5449;
+  background: #1d5449;
+  color: #fff;
+}
+
+/* First column stays put while the tiers scroll. */
+body.gn-aligned.page-id-604 main .pricing-container .header .pricing-header-item,
+body.gn-aligned.page-id-604 main .pricing-container .sub-header .pricing-header-item,
+body.gn-aligned.page-id-604 main .pricing-container .feature.pricing-header-item {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  background: #fff;
+  box-shadow: 8px 0 18px -14px rgba(10, 27, 48, 0.35);
+}
+
+body.gn-aligned.page-id-604 main .pricing-container .header .pricing-header-item {
+  z-index: 3;
+  box-shadow: 8px 0 18px -14px rgba(10, 27, 48, 0.2);
+}
+
+body.gn-aligned.page-id-604 main .pricing-container .sub-header .pricing-header-item {
+  background: #f6f8fb;
+}
+
+/* Terms */
+body.gn-aligned.page-id-604 main .packages-box {
+  margin-top: 28px;
+  padding: 28px 28px 8px;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  background: #f6f8fb;
+}
+
+body.gn-aligned.page-id-604 main .packages-box h3.sub-title {
+  margin: 0;
+  color: #0a1b30;
+  font-size: clamp(1.25rem, 1rem + 0.5vw, 1.5rem);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+body.gn-aligned.page-id-604 main .packages-box .ul-arrow-box {
+  margin-top: 16px;
+}
+
+body.gn-aligned.page-id-604 main .packages-box .ul-arrow-box > li {
+  margin-bottom: 4px;
+  padding-bottom: 12px;
+  color: #4a5b70;
+  font-size: 0.96875rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+/* Newsletter */
+body.gn-aligned.page-id-604 main .newsletter-box {
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 4px 16px rgba(10, 27, 48, 0.04);
+}
+
+body.gn-aligned.page-id-604 main .newsletter-title {
+  color: #0a1b30;
+  font-size: clamp(1.375rem, 1.1rem + 0.8vw, 1.75rem);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+body.gn-aligned.page-id-604 main .newsletter-text {
+  max-width: 640px;
+  margin-inline: auto;
+  color: #4a5b70;
+  font-size: 0.96875rem;
+  line-height: 1.6;
+}
+
+body.gn-aligned.page-id-604 main .newsletter-box .input-box input#email {
+  border: 1px solid #e2e8f0;
+  border-radius: 100px;
+  background: #fff;
+  color: #0a1b30;
+  font-family: "Instrument Sans", ui-sans-serif, system-ui, sans-serif !important;
+}
+
+body.gn-aligned.page-id-604 main .newsletter-box .input-box input#email::placeholder {
+  color: #8fa0b8;
+}
+
+body.gn-aligned.page-id-604 main .newsletter-box .input-box input#email:focus {
+  border-color: #2d7261;
+  box-shadow: 0 0 0 3px rgba(45, 114, 97, 0.16);
+  outline: none;
+}
+
+body.gn-aligned.page-id-604 main .newsletter-box .subscribe-btn input[type="submit"] {
+  border: 1px solid #2d7261;
+  border-radius: 100px;
+  background: #2d7261;
+  color: #fff;
+  font-family: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 160ms cubic-bezier(0.2, 0, 0, 1), border-color 160ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+body.gn-aligned.page-id-604 main .newsletter-box .subscribe-btn input[type="submit"]:hover {
+  border-color: #1d5449;
+  background: #1d5449;
+}
+
+body.gn-aligned.page-id-604 main .newsletter-box .checkbox-box {
+  max-width: 640px;
+  color: #4a5b70;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  text-align: left;
+}
+
+body.gn-aligned.page-id-604 main .newsletter-box .checkbox-box input[type="checkbox"] {
+  accent-color: #2d7261;
+}
+
+body.gn-aligned.page-id-604 main .newsletter-box .privacy-policy_text,
+body.gn-aligned.page-id-604 main .newsletter-box .privacy-policy_text a {
+  color: #4a5b70;
+}
+
+body.gn-aligned.page-id-604 main .newsletter-box .privacy-policy_text a {
+  color: #2d7261;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* Tablet/desktop: fluid comparison grid fills the card (no empty strip on the right). */
+@media (min-width: 992px) {
+  body.gn-aligned.page-id-604 main .wp-block-column.pricing-table > .pricing-table {
+    overflow-x: visible;
+  }
+
+  body.gn-aligned.page-id-604 main .pricing-container {
+    width: 100%;
+    min-width: 0;
+  }
+
+  body.gn-aligned.page-id-604 main .pricing-container .header,
+  body.gn-aligned.page-id-604 main .pricing-container .sub-header,
+  body.gn-aligned.page-id-604 main .pricing-container .table-row {
+    display: grid !important;
+    grid-template-columns: minmax(200px, 32%) repeat(4, minmax(0, 1fr));
+    width: 100%;
+  }
+
+  body.gn-aligned.page-id-604 main .pricing-container .header-item,
+  body.gn-aligned.page-id-604 main .pricing-container .sub-header-item,
+  body.gn-aligned.page-id-604 main .pricing-container .pricing-text,
+  body.gn-aligned.page-id-604 main .pricing-container .feature,
+  body.gn-aligned.page-id-604 main .pricing-container .pricing-header-item {
+    width: auto;
+    min-width: 0;
+    max-width: none;
+    flex: initial;
+  }
+
+  body.gn-aligned.page-id-604 main .pricing-container .header .pricing-header-item,
+  body.gn-aligned.page-id-604 main .pricing-container .sub-header .pricing-header-item,
+  body.gn-aligned.page-id-604 main .pricing-container .feature.pricing-header-item {
+    position: static;
+    box-shadow: none;
+  }
+
+  body.gn-aligned.page-id-604 main .pricing-container .header-item,
+  body.gn-aligned.page-id-604 main .pricing-container .sub-header-item {
+    padding: 20px 14px 18px;
+  }
+
+  body.gn-aligned.page-id-604 main .pricing-container .pricing-text {
+    padding: 20px 12px;
+  }
+
+  body.gn-aligned.page-id-604 main .pricing-container .header-item span {
+    font-size: 0.6875rem;
+    letter-spacing: 0.07em;
+  }
+}
+
+@media (min-width: 1200px) {
+  body.gn-aligned.page-id-604 main .pricing-container .header,
+  body.gn-aligned.page-id-604 main .pricing-container .sub-header,
+  body.gn-aligned.page-id-604 main .pricing-container .table-row {
+    grid-template-columns: minmax(260px, 34%) repeat(4, minmax(0, 1fr));
+  }
+}
+
+/* Phones and tablets: the theme turns each row into display:block, which
+   stacked the cells into one narrow column. Keep the comparison grid at fixed
+   column widths; the card scrolls sideways (see the fade above). */
+@media (max-width: 991.98px) {
+  body.gn-aligned.page-id-604 main .pricing-container .header,
+  body.gn-aligned.page-id-604 main .pricing-container .sub-header,
+  body.gn-aligned.page-id-604 main .pricing-container .table-row {
+    display: grid !important;
+    grid-template-columns: 210px repeat(4, 148px);
+    width: max-content;
+  }
+
+  body.gn-aligned.page-id-604 main .pricing-container .header-item,
+  body.gn-aligned.page-id-604 main .pricing-container .sub-header-item,
+  body.gn-aligned.page-id-604 main .pricing-container .pricing-text,
+  body.gn-aligned.page-id-604 main .pricing-container .feature,
+  body.gn-aligned.page-id-604 main .pricing-container .pricing-header-item {
+    width: auto;
+    min-width: 0;
+    max-width: none;
+    flex: initial;
+  }
+}
+
+@media (max-width: 991.98px) {
+  body.gn-aligned.page-id-604 main .wp-block-column.pricing-table.top-space {
+    padding-top: 40px;
+  }
+
+  body.gn-aligned.page-id-604 main .wp-block-column.pricing-table.bottom-space {
+    padding-bottom: 36px;
+  }
+
+  /* Designed line breaks have no spaces around them. On a narrow
+     measure they would glue words together, so they become spaces. */
+  body.gn-aligned.page-id-604 main .wp-block-column.pricing-table > .h2-title br {
+    display: inline;
+  }
+
+  body.gn-aligned.page-id-604 main .wp-block-column.pricing-table > .h2-title br::before {
+    content: " ";
+  }
+
+  body.gn-aligned.page-id-604 main .pricing-container .header-item,
+  body.gn-aligned.page-id-604 main .pricing-container .sub-header-item,
+  body.gn-aligned.page-id-604 main .pricing-container .pricing-text {
+    width: 148px;
+    min-width: 148px;
+    max-width: 148px;
+  }
+
+  body.gn-aligned.page-id-604 main .pricing-container .pricing-header-item {
+    width: 210px;
+    min-width: 210px;
+    max-width: 210px;
+  }
+
+  body.gn-aligned.page-id-604 main .packages-box {
+    padding: 22px 18px 6px;
+  }
+
+  body.gn-aligned.page-id-604 main .send-request-btn {
+    padding: 8px 12px;
+    font-size: 0.8125rem;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 767px) {
+  body.gn-aligned.page-id-604 main .newsletter-box .form-box {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  body.gn-aligned.page-id-604 main .newsletter-box .input-box,
+  body.gn-aligned.page-id-604 main .newsletter-box .input-box input#email,
+  body.gn-aligned.page-id-604 main .newsletter-box .subscribe-btn,
+  body.gn-aligned.page-id-604 main .newsletter-box .subscribe-btn input[type="submit"] {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  body.gn-aligned.page-id-604 main .newsletter-box .subscribe-btn input[type="submit"] {
+    margin: 12px 0 0;
+  }
+}
+
+@media (max-width: 575.98px) {
+  body.gn-aligned.page-id-604 main .main-hero-section-box {
+    margin: 16px 12px 0 !important;
+  }
+
+  body.gn-aligned.page-id-604 main .banner-color-box {
+    border-radius: 18px;
+    padding: 32px 16px;
+  }
+
+  body.gn-aligned.page-id-604 main .currency-selector {
+    justify-content: flex-start;
+  }
+
+  body.gn-aligned.page-id-604 main .newsletter-box {
+    padding: 28px 18px;
+  }
+
+  body.gn-aligned.page-id-604 main .newsletter-box .form-box {
+    align-items: stretch;
+  }
+
+  body.gn-aligned.page-id-604 main .newsletter-box .input-box,
+  body.gn-aligned.page-id-604 main .newsletter-box .input-box input#email,
+  body.gn-aligned.page-id-604 main .newsletter-box .subscribe-btn,
+  body.gn-aligned.page-id-604 main .newsletter-box .subscribe-btn input[type="submit"] {
+    width: 100%;
+  }
+
+  body.gn-aligned.page-id-604 main .newsletter-box .subscribe-btn input[type="submit"] {
+    margin: 12px 0 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.gn-aligned.page-id-604 main #currency,
+  body.gn-aligned.page-id-604 main .send-request-btn,
+  body.gn-aligned.page-id-604 main .newsletter-box .subscribe-btn input[type="submit"] {
+    transition: none;
+  }
+}
